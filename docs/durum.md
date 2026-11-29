@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 27 Kasım 2026 (Gece görünmeyen cisim cümlesi düzeltildi)
+Son güncelleme: 29 Kasım 2026 (Ufuk çizgisindeki cisim '0,0 derece ötede' demiyor)
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,8 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 27 Kasım — Gece görünmeyen cisim için "ışığın içinde kaybolmuştu" denmiyor (Gaziantep 20:17).
+Son: 29 Kasım — Arka kapıda ufuk çizgisindeki cisim için "0,0 derece ötede" denmiyor (Çorum 18:30).
+Önceki: 27 Kasım — Gece görünmeyen cisim için "ışığın içinde kaybolmuştu" denmiyor (Gaziantep 20:17).
 Önceki: 26 Kasım — Arka kapıda batmış cisim için "tam orada bulurdun" denmiyor (Ordu 09:05).
 Önceki: 23 Kasım — Dip noktadaki cisim için "tam orada bulurdun" denmiyor (Van 23:50).
 Önceki: 21 Kasım — Geri sahnesi "X ise…" bağlacı düzeltildi (Rize 02:15).

@@ -728,3 +728,13 @@ def test_gunduz_kapanislari_gun_isigi_hepsini_ortmustu_demez():
         assert "hepsini" not in k
         assert "hiçbiri görünmüyordu" not in k
     assert any("ufkun altındaydı" in k for k in sozluk.KAPANISLAR)
+
+
+def test_arka_kapi_ufuk_cizgisindeki_cisim_icin_sifir_derece_ötede_demez():
+    """Çorum 1966-01-06 18:30: Mars batı ufkunda (0,0°); 'yalnızca 0,0 derece ötede' deniyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1966, 1, 6), birth_time=time(18, 30),
+        latitude=40.5506, longitude=34.9556, place_name="Çorum"))
+    metin = uret(harita)[1]
+    assert "0,0 derece" not in metin
+    assert "tam batı ufkunun çizgisinde" in metin

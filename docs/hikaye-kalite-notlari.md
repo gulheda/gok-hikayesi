@@ -912,3 +912,23 @@ Açık gözlemler:
 - Kars/Trabzon/Konya: "ağırlık merkezine vardın; kapıda değildi" tuhaflığı sürüyor.
 - Konya: Güneş altta, Venüs "birkaç adım ötede" ama 3. evde; kabul edilebilir.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 29 Kasım 2026
+
+Denenen haritalar (tarih saat il):
+- 1984-05-09 08:15 Kayseri
+- 1973-11-23 21:05 Mersin
+- 2012-03-17 04:40 Afyonkarahisar
+- 1995-09-29 13:55 Diyarbakır
+- 1966-01-06 18:30 Çorum
+
+Bulgu: Çorum'da Mars batı ufkunun tam üzerindeyken (0,0°) arka kapı sahnesi
+"batı ufkundan yalnızca 0,0 derece ötede" diyordu. Düzeltme: sıfır uzaklıkta
+"tam batı ufkunun çizgisinde". Test:
+`test_arka_kapi_ufuk_cizgisindeki_cisim_icin_sifir_derece_ötede_demez`.
+
+Açık gözlemler:
+- Diyarbakır 13:55: öğleden sonra Uranüs/Neptün için "birkaç dakika önce yükselmişti" gündüz görünürlüğü iması taşıyor; kulede "ikisini aynı bakışta göremezdin" yine belirsiz.
+- Mersin: Neptün/Güneş gece cümlesi doğru; "o gece, ... gündüz de gece de" iç çelişki yok ama ağır.
+- Afyonkarahisar: "Güneş ufkun altında olduğundan ... seçilemezlerdi" doğru; kimlik bölgesi "34 derece" kuşak ifadesi kabul edilebilir.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

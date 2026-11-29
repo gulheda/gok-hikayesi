@@ -287,6 +287,15 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "") -> str:
     return "O anda gökyüzüne bakabilseydin, onu tam orada bulurdun."
 
 
+def _ufuk_uzaklik_ifadesi(referans: str, derece: str) -> str:
+    """', batı ufkundan yalnızca 1,2 derece ötede'; tam çizgideyse
+    ', tam batı ufkunun çizgisinde' ('0,0 derece ötede' denmez)."""
+    if derece.split()[0] == "0,0":
+        iyelik = referans.replace("ufkundan", "ufkunun")
+        return f", tam {iyelik} çizgisinde"
+    return f", {referans} yalnızca {derece} ötede"
+
+
 def bolum_kapi(b: Baglam) -> List[str]:
     """Açısal noktalara yakın cisimler: dışarıdan ilk görünen."""
     acisal = b.imzalar.get("angular", [])
@@ -332,7 +341,7 @@ def bolum_kapi(b: Baglam) -> List[str]:
     satirlar.append(
         f"{durak_cumlesi} {nokta.varis}; {nokta.ikinci}. "
         f"{buyuk_harf(bulunma(kurgu))} {b.olcumle(cisim_adi)} bekliyordu"
-        + (f", {nokta.referans} yalnızca {derece} ötede" if derece else "")
+        + (_ufuk_uzaklik_ifadesi(nokta.referans, derece) if derece else "")
         + f": {rol}. {_kule_kapanis(b, cisim_adi, kurgu)}"
     )
 
