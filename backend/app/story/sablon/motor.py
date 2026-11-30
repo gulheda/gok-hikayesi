@@ -665,9 +665,13 @@ def bolum_gomulu(b: Baglam) -> List[str]:
     if f"{ad} de oradaydı" in (b.onceki_metin or ""):
         return []
 
+    # Gece Güneş ufkun altındayken "ışık yutmuştu" anlamsız (Muğla 22:30).
+    neden = ("Güneş'e öyle yakın duruyordu ki gökte onu ayırt edecek bir "
+             "yer kalmamıştı." if b.gunduz is False else
+             "Güneş'e öyle yakın duruyordu ki ışık onu yutmuştu.")
     return [
-        f"Ülkede bir kişi daha vardı ve onu hiç göremedin: {ad}. Güneş'e "
-        "öyle yakın duruyordu ki ışık onu yutmuştu. Ağırlığını hissettin, "
+        f"Ülkede bir kişi daha vardı ve onu hiç göremedin: {ad}. {neden} "
+        "Ağırlığını hissettin, "
         f"{k.fiil_anlati}; ama yüzünü hiç görmedin. Onu sorduğunda kimse "
         "orada olmadığını söylemedi; yalnızca kimse onu görmemişti."
     ]

@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 29 Kasım 2026 (Ufuk çizgisindeki cisim '0,0 derece ötede' demiyor)
+Son güncelleme: 30 Kasım 2026 (Gece gömülü cisim için 'ışık onu yutmuştu' denmiyor)
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,8 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 29 Kasım — Arka kapıda ufuk çizgisindeki cisim için "0,0 derece ötede" denmiyor (Çorum 18:30).
+Son: 30 Kasım — Gece gömülü cisim için 'ışık onu yutmuştu' denmiyor (Muğla 22:30).
+Önceki: 29 Kasım — Arka kapıda ufuk çizgisindeki cisim için "0,0 derece ötede" denmiyor (Çorum 18:30).
 Önceki: 27 Kasım — Gece görünmeyen cisim için "ışığın içinde kaybolmuştu" denmiyor (Gaziantep 20:17).
 Önceki: 26 Kasım — Arka kapıda batmış cisim için "tam orada bulurdun" denmiyor (Ordu 09:05).
 Önceki: 23 Kasım — Dip noktadaki cisim için "tam orada bulurdun" denmiyor (Van 23:50).

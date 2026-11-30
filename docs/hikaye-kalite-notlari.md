@@ -932,3 +932,21 @@ Açık gözlemler:
 - Mersin: Neptün/Güneş gece cümlesi doğru; "o gece, ... gündüz de gece de" iç çelişki yok ama ağır.
 - Afyonkarahisar: "Güneş ufkun altında olduğundan ... seçilemezlerdi" doğru; kimlik bölgesi "34 derece" kuşak ifadesi kabul edilebilir.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 30 Kasım 2026
+
+Denenen haritalar (tarih saat il):
+- 1979-04-02 15:40 Adana
+- 1991-12-12 03:10 Sivas
+- 2008-07-27 22:30 Muğla
+- 1957-10-04 10:00 Erzurum
+
+Bulgu: Muğla'da gece (22:30, Güneş ufkun altında) gömülü Merkür için
+"ışık onu yutmuştu" deniyordu. Düzeltme: gece varyantı ("gökte onu ayırt
+edecek bir yer kalmamıştı"). Test: `test_gece_gomulu_cisim_isik_onu_yutmustu_demez`.
+
+Açık gözlemler:
+- Muğla: kule+kapı "ikisini aynı bakışta göremezdin" belirsizliği sürüyor; Uranüs "birkaç dakika önce yükselmişti" gece, sorun yok.
+- Sivas: "Ülkenin yarısında kimse yoktu... 201 derece" kabul edilebilir; "kapıda değildi" tuhaflığı sürüyor.
+- Adana/Erzurum: belirgin hata yok.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

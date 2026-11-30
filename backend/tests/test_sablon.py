@@ -738,3 +738,15 @@ def test_arka_kapi_ufuk_cizgisindeki_cisim_icin_sifir_derece_ötede_demez():
     metin = uret(harita)[1]
     assert "0,0 derece" not in metin
     assert "tam batı ufkunun çizgisinde" in metin
+
+
+def test_gece_gomulu_cisim_isik_onu_yutmustu_demez():
+    """Muğla 2008-07-27 22:30: Güneş ufkun altında, Merkür Güneş'e 2°;
+    'ışık onu yutmuştu' gece anlamsızdı."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(2008, 7, 27), birth_time=time(22, 30),
+        latitude=37.2153, longitude=28.3636, place_name="Muğla"))
+    assert harita.body("Sun").house < 7
+    metin = uret(harita)[1]
+    assert "ışık onu yutmuştu" not in metin
+    assert "Ülkede bir kişi daha vardı" in metin
