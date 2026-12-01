@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 30 Kasım 2026 (Gece gömülü cisim için 'ışık onu yutmuştu' denmiyor)
+Son güncelleme: 1 Aralık 2026 (Akşam doğumlarında kapanış "o gece" yerine "o akşam" diyor)
 
 ## Çalışan ve doğrulanmış
 

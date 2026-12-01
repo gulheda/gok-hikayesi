@@ -950,3 +950,21 @@ Açık gözlemler:
 - Sivas: "Ülkenin yarısında kimse yoktu... 201 derece" kabul edilebilir; "kapıda değildi" tuhaflığı sürüyor.
 - Adana/Erzurum: belirgin hata yok.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 1 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1987-02-14 12:00 Kırıkkale
+- 1978-08-30 19:40 Rize
+- 2003-06-11 01:20 Balıkesir
+- 1990-11-02 07:30 Tokat
+
+Bulgu: Rize'de 19:40'ta açılış "akşamı" derken kapanış "O gece, Rize
+üstünde" diyordu. Düzeltme: akşam vaktinde (19-23, Güneş batmış) kapanış ve
+`Baglam.an` "o akşam" / "akşam olmuştu" diyor. Test:
+`test_aksam_dogumunda_kapanis_gece_demez`.
+
+Açık gözlemler:
+- Yalnız sahnesindeki "bulamaz/yoktur" geniş zaman kalıpları (sozluk.py `yalnizken`) geçmiş zamanlı anlatıda gnomik; tutarlı olduğu için bırakıldı.
+- Kırıkkale/Tokat: "ağırlık merkezine vardın" tuhaflığı sürüyor; belirgin başka hata yok.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

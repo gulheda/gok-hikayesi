@@ -750,3 +750,14 @@ def test_gece_gomulu_cisim_isik_onu_yutmustu_demez():
     metin = uret(harita)[1]
     assert "ışık onu yutmuştu" not in metin
     assert "Ülkede bir kişi daha vardı" in metin
+
+
+def test_aksam_dogumunda_kapanis_gece_demez():
+    """Rize, 30.08.1978 19:40: açılış 'akşamı' diyor, kapanış 'o gece' demez."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1978, 8, 30), birth_time=time(19, 40),
+        latitude=41.0201, longitude=40.5234, place_name="Rize"))
+    assert harita.body("Sun").house < 7
+    _, govde = uret(harita)
+    assert "akşamı" in govde
+    assert "o gece" not in govde.lower() and "gece vardı" not in govde

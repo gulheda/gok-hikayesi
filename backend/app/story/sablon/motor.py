@@ -129,7 +129,15 @@ class Baglam:
     @property
     def an(self) -> str:
         """'o gün' / 'o gece': Güneş'in konumuna uyan zaman ifadesi."""
-        return "o gece" if self.gunduz is False else "o gün"
+        if self.gunduz is False:
+            return "o akşam" if self._vakit() == "akşamı" else "o gece"
+        return "o gün"
+
+    def _vakit(self) -> Optional[str]:
+        """Saat biliniyorsa günün vakti ('akşamı' vb.), yoksa None."""
+        if not self.chart.birth.time_known:
+            return None
+        return gunun_vakti(self.chart.birth.birth_time.hour)
 
     @property
     def yer_kisa(self) -> str:
@@ -775,11 +783,16 @@ def bolum_kapanis(b: Baglam) -> List[str]:
                  None: KAPANISLAR_BELIRSIZ}[b.gunduz]
         kapanis = b.sec(havuz).format(yer=b.yer_kisa)
         # Güneş ufkun altında ama saat sabah (şafak): "o gece" yanlış olur.
-        if (b.gunduz is False and b.chart.birth.time_known
-                and gunun_vakti(b.chart.birth.birth_time.hour) == "sabahı"):
+        if b.gunduz is False and b._vakit() == "sabahı":
             kapanis = (kapanis.replace("O gece", "O sabah")
                        .replace("o gece", "o sabah")
                        .replace("gece vardı", "şafak sökmemişti"))
+        # Akşam (19-23, Güneş batmış): açılış "akşamı" diyorsa kapanış "gece"
+        # demesin.
+        elif b.gunduz is False and b._vakit() == "akşamı":
+            kapanis = (kapanis.replace("O gece", "O akşam")
+                       .replace("o gece", "o akşam")
+                       .replace("gece vardı", "akşam olmuştu"))
     return [kapanis]
 
 
