@@ -366,7 +366,8 @@ def bolum_kapi(b: Baglam) -> List[str]:
             # demek yanlış olur (Yükselen ile Tepe çeyrek daire uzakta).
             yer_cumlesi = (
                 f"{buyuk_harf(bulunma(ikinci_nokta.ad))} ise "
-                f"{ikinci_adi} bekliyordu; ikisini aynı bakışta göremezdin."
+                f"{ikinci_adi} bekliyordu; {cisim_adi} ile {ikinci_adi} tek bir "
+                "bakışa sığmazdı."
             )
         satirlar.append(
             yer_cumlesi + " Hangisinin sana yol gösterdiğini, hangisinin "

@@ -761,3 +761,14 @@ def test_aksam_dogumunda_kapanis_gece_demez():
     _, govde = uret(harita)
     assert "akşamı" in govde
     assert "o gece" not in govde.lower() and "gece vardı" not in govde
+
+
+def test_kapi_sahnesi_iki_cismi_adiyla_anar_belirsiz_ikisi_demez():
+    """Samsun 1994-12-25 11:25: kule + arka kapı; 'ikisini aynı bakışta
+    göremezdin' hangi iki kişi olduğunu belirsiz bırakıyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1994, 12, 25), birth_time=time(11, 25),
+        latitude=41.2867, longitude=36.33, place_name="Samsun"))
+    metin = uret(harita)[1]
+    assert "ikisini aynı bakışta" not in metin
+    assert "Güneş ile Ay tek bir bakışa sığmazdı" in metin

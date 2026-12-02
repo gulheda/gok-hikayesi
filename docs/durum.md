@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 1 Aralık 2026 (Akşam doğumlarında kapanış "o gece" yerine "o akşam" diyor)
+Son güncelleme: 2 Aralık 2026 (Kapı sahnesinde belirsiz "ikisini aynı bakışta göremezdin" kaldırıldı)
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,7 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 30 Kasım — Gece gömülü cisim için 'ışık onu yutmuştu' denmiyor (Muğla 22:30).
+Son: 2 Aralık — Kapı sahnesinde iki cisim adıyla anılıyor, "ikisi" belirsizliği giderildi (Samsun 11:25).
 Önceki: 29 Kasım — Arka kapıda ufuk çizgisindeki cisim için "0,0 derece ötede" denmiyor (Çorum 18:30).
 Önceki: 27 Kasım — Gece görünmeyen cisim için "ışığın içinde kaybolmuştu" denmiyor (Gaziantep 20:17).
 Önceki: 26 Kasım — Arka kapıda batmış cisim için "tam orada bulurdun" denmiyor (Ordu 09:05).

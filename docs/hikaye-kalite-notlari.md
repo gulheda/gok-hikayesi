@@ -968,3 +968,23 @@ Açık gözlemler:
 - Yalnız sahnesindeki "bulamaz/yoktur" geniş zaman kalıpları (sozluk.py `yalnizken`) geçmiş zamanlı anlatıda gnomik; tutarlı olduğu için bırakıldı.
 - Kırıkkale/Tokat: "ağırlık merkezine vardın" tuhaflığı sürüyor; belirgin başka hata yok.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 2 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1982-03-21 06:10 Antalya
+- 1969-07-20 16:45 Van
+- 2001-10-09 23:50 Edirne
+- 1994-12-25 11:25 Samsun
+
+Bulgu: Kapı sahnesinde iki cisim farklı açısal noktalardayken "ikisini aynı
+bakışta göremezdin" ifadesi (günlerdir açık gözlem) kimden söz ettiğini
+belirsiz bırakıyordu. Düzeltme: iki cisim adıyla anılıyor ("Güneş ile Ay tek
+bir bakışa sığmazdı"). Test:
+`test_kapi_sahnesi_iki_cismi_adiyla_anar_belirsiz_ikisi_demez`.
+
+Açık gözlemler:
+- Samsun: Kule için "gökyüzünün en tepesinden" ifadesi Tepe (MC) noktası için yaklaşık; kabul edildi.
+- Van 16:45: kapanış "hiçbiri seçilemiyordu" gündüz Ay için kesin değil; ince bir nokta.
+- Edirne/Antalya: "ağırlık merkezine vardın; kapıda değildi" tuhaflığı sürüyor.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
