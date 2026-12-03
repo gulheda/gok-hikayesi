@@ -772,3 +772,15 @@ def test_kapi_sahnesi_iki_cismi_adiyla_anar_belirsiz_ikisi_demez():
     metin = uret(harita)[1]
     assert "ikisini aynı bakışta" not in metin
     assert "Güneş ile Ay tek bir bakışa sığmazdı" in metin
+
+
+def test_bodrum_sahnesi_dipten_uzak_cisim_icin_tam_oradaydi_demez():
+    """Trabzon 1996-09-03 14:05: Satürn dipten 3,9 derece ötede; 'yalnızca 3,9 derece ötede' ile 'tam oradaydı' çelişiyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1996, 9, 3), birth_time=time(14, 5),
+        latitude=41.0027, longitude=39.7168, place_name="Trabzon"))
+    metin = uret(harita)[1]
+    assert "Bodrumda Satürn" in metin
+    assert "yerin altındaydı" in metin
+    assert "haritada tam oradaydı" not in metin
+    assert "hemen yanında duruyordu" in metin

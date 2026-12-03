@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 2 Aralık 2026 (Kapı sahnesinde belirsiz "ikisini aynı bakışta göremezdin" kaldırıldı)
+Son güncelleme: 3 Aralık 2026 (Bodrum sahnesinde "3,9 derece ötede" ile "tam oradaydı" çelişkisi giderildi)
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,8 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 2 Aralık — Kapı sahnesinde iki cisim adıyla anılıyor, "ikisi" belirsizliği giderildi (Samsun 11:25).
+Son: 3 Aralık — Bodrum sahnesinde dipten uzak cisim için "tam oradaydı" denmiyor (Trabzon 14:05).
+Önceki: 2 Aralık — Kapı sahnesinde iki cisim adıyla anılıyor, "ikisi" belirsizliği giderildi (Samsun 11:25).
 Önceki: 29 Kasım — Arka kapıda ufuk çizgisindeki cisim için "0,0 derece ötede" denmiyor (Çorum 18:30).
 Önceki: 27 Kasım — Gece görünmeyen cisim için "ışığın içinde kaybolmuştu" denmiyor (Gaziantep 20:17).
 Önceki: 26 Kasım — Arka kapıda batmış cisim için "tam orada bulurdun" denmiyor (Ordu 09:05).

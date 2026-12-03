@@ -269,8 +269,10 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "") -> str:
     if kurgu == "bodrum":
         # Dip nokta ufkun çok altındadır; "gökyüzüne bakabilseydin bulurdun"
         # fiziksel olarak yanlış olur.
+        # Cümle hemen önce "dipten X derece ötede" diyor; "tam oradaydı" ile
+        # (örn. 3,9 derece) çelişmesin.
         return ("Gökyüzünden bakınca onu hiç göremezdin, yerin altındaydı; "
-                "ama haritada tam oradaydı.")
+                "ama haritada o noktanın hemen yanında duruyordu.")
     if kurgu == "kapı" and b.chart.houses.ascendant is not None:
         # Boylamı Yükselen'den büyük cisim henüz doğmamıştır (ufkun altında).
         for body in b.chart.bodies:

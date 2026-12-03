@@ -988,3 +988,21 @@ Açık gözlemler:
 - Van 16:45: kapanış "hiçbiri seçilemiyordu" gündüz Ay için kesin değil; ince bir nokta.
 - Edirne/Antalya: "ağırlık merkezine vardın; kapıda değildi" tuhaflığı sürüyor.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 3 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1975-05-17 04:30 Kütahya
+- 1996-09-03 14:05 Trabzon
+- 1984-01-08 21:15 Konya
+- 2010-06-22 17:50 Hatay
+
+Bulgu: Trabzon'da bodrum sahnesi "dipten yalnızca 3,9 derece ötede" dedikten
+sonra "haritada tam oradaydı" diyordu (çelişki). Düzeltme: "o noktanın hemen
+yanında duruyordu". Test: `test_bodrum_sahnesi_dipten_uzak_cisim_icin_tam_oradaydi_demez`.
+
+Açık gözlemler:
+- Kütahya: "Bozacak bir düzen bulamaz" (yalnızken, geniş zaman) hâlâ gnomik; bilinçli bırakıldı.
+- Hatay/Trabzon: gündüz kapanışı "hiçbiri seçilemiyordu" doğru (cisimler ufkun altında/ışıkta); sorun yok.
+- Konya: belirgin hata yok.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
