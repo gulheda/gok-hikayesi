@@ -275,11 +275,13 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "") -> str:
                 "ama haritada o noktanın hemen yanında duruyordu.")
     if kurgu == "kapı" and b.chart.houses.ascendant is not None:
         # Boylamı Yükselen'den büyük cisim henüz doğmamıştır (ufkun altında).
+        # Önceki cümle "ufuktan X derece ötede" der; "tam oradaydı" çelişir.
         for body in b.chart.bodies:
             fark = (body.longitude - b.chart.houses.ascendant + 180.0) % 360.0 - 180.0
             if body.name_tr == cisim_adi and 0 < fark <= 8.0:
                 return ("Henüz doğmamıştı, ufkun altındaydı; gökyüzünde "
-                        "onu göremezdin, ama haritada tam oradaydı.")
+                        "onu göremezdin, ama haritada o noktanın hemen "
+                        "yanında duruyordu.")
     if kurgu == "arka kapı" and b.chart.houses.ascendant is not None:
         # Boylamı Alçalan'dan küçük cisim (6. ev) batmıştır, ufkun altındadır.
         alcalan = (b.chart.houses.ascendant + 180.0) % 360.0
@@ -287,7 +289,8 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "") -> str:
             fark = (body.longitude - alcalan + 180.0) % 360.0 - 180.0
             if body.name_tr == cisim_adi and -8.0 <= fark < 0:
                 return ("Çoktan batmıştı, ufkun altındaydı; gökyüzünde "
-                        "onu göremezdin, ama haritada tam oradaydı.")
+                        "onu göremezdin, ama haritada o noktanın hemen "
+                        "yanında duruyordu.")
     gunes = b.chart.body("Sun")
     for body in b.chart.bodies:
         if body.name_tr == cisim_adi and body.key != "Sun" and gunes:

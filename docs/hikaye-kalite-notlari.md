@@ -1006,3 +1006,23 @@ Açık gözlemler:
 - Hatay/Trabzon: gündüz kapanışı "hiçbiri seçilemiyordu" doğru (cisimler ufkun altında/ışıkta); sorun yok.
 - Konya: belirgin hata yok.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 4 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1983-09-15 08:20 Malatya
+- 2005-02-27 13:35 Aydın
+- 1972-12-05 20:45 Kars
+- 1999-05-30 05:05 Mersin
+
+Bulgu: Kapı/arka kapı sahnesinde ("Güneş doğu ufkundan yalnızca 6,9 derece
+ötede… haritada tam oradaydı", Aydın'da Mars 1,6°) uzaklık söylendikten sonra
+"tam oradaydı" çelişiyordu (dünkü bodrum düzeltmesinin aynısı). Düzeltme:
+"o noktanın hemen yanında duruyordu". Test:
+`test_kapi_ve_arka_kapi_sahnesi_ufuktan_uzak_cisim_icin_tam_oradaydi_demez`.
+
+Açık gözlemler:
+- Işığa karışan cisim dalında ("ışığa karışmıştı; ama haritada tam oradaydı") da aynı çelişki olabilir; uzaklık cümlesi yoksa sorun yok, izlenecek.
+- Kars: Güneş ufkun altında, meclis "kök bölgesi" doğru; "Neptün gündüz de gece de görünmezdi" Güneş'e 8° için kabul edilebilir.
+- Malatya/Kars: belirgin başka hata yok.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

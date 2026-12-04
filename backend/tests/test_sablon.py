@@ -784,3 +784,21 @@ def test_bodrum_sahnesi_dipten_uzak_cisim_icin_tam_oradaydi_demez():
     assert "yerin altındaydı" in metin
     assert "haritada tam oradaydı" not in metin
     assert "hemen yanında duruyordu" in metin
+
+
+def test_kapi_ve_arka_kapi_sahnesi_ufuktan_uzak_cisim_icin_tam_oradaydi_demez():
+    """Mersin 1999-05-30 05:05 (Güneş ufuktan 6,9°) ve Aydın 2005-02-27 13:35 (Mars 1,6°)."""
+    mersin = calculate_chart(BirthInput(
+        birth_date=date(1999, 5, 30), birth_time=time(5, 5),
+        latitude=36.8, longitude=34.6333, place_name="Mersin"))
+    metin = uret(mersin)[1]
+    assert "Henüz doğmamıştı, ufkun altındaydı" in metin
+    assert "haritada tam oradaydı" not in metin
+    assert "hemen yanında duruyordu" in metin
+    aydin = calculate_chart(BirthInput(
+        birth_date=date(2005, 2, 27), birth_time=time(13, 35),
+        latitude=37.8444, longitude=27.8458, place_name="Aydın"))
+    metin = uret(aydin)[1]
+    assert "Çoktan batmıştı, ufkun altındaydı" in metin
+    assert "haritada tam oradaydı" not in metin
+    assert "hemen yanında duruyordu" in metin
