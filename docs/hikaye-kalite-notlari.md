@@ -1026,3 +1026,21 @@ Açık gözlemler:
 - Kars: Güneş ufkun altında, meclis "kök bölgesi" doğru; "Neptün gündüz de gece de görünmezdi" Güneş'e 8° için kabul edilebilir.
 - Malatya/Kars: belirgin başka hata yok.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 5 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1991-04-12 07:40 Sivas
+- 1978-11-02 18:25 Muğla
+- 2003-08-19 02:10 Diyarbakır
+- 1965-06-06 12:00 Eskişehir
+
+Bulgu: Muğla'da arka kapıda "batı ufkundan yalnızca 1,2 derece ötede… ışığa
+karışmıştı; ama haritada tam oradaydı" (dünkü notta izlenecek denen dal)
+çelişiyordu. Düzeltme: "o noktanın hemen yanında duruyordu". Test:
+`test_isiga_karisan_cisim_icin_uzaklik_sonrasi_tam_oradaydi_demez`.
+
+Açık gözlemler:
+- Eskişehir: gündüz ışığa karışan Merkür/Jüpiter'li ortaklık için "Gökyüzünde de öyleydiler" kabul edilebilir.
+- Diyarbakır/Sivas: belirgin başka hata yok.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

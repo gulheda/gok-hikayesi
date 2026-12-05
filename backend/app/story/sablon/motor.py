@@ -295,8 +295,9 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "") -> str:
     for body in b.chart.bodies:
         if body.name_tr == cisim_adi and body.key != "Sun" and gunes:
             if angular_separation(body.longitude, gunes.longitude) <= gokyuzu.GORUNMEZLIK_SINIRI:
+                # Önceki cümle noktadan "X derece ötede" der; "tam oradaydı" çelişir.
                 return ("Gökyüzünde onu seçemezdin, ışığa karışmıştı; "
-                        "ama haritada tam oradaydı.")
+                        "ama haritada o noktanın hemen yanında duruyordu.")
     return "O anda gökyüzüne bakabilseydin, onu tam orada bulurdun."
 
 

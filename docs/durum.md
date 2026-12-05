@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 4 Aralık 2026 (Kapı/arka kapı sahnesinde "derece ötede" ile "tam oradaydı" çelişkisi giderildi)
+Son güncelleme: 5 Aralık 2026 (Işığa karışan cisim için uzaklık sonrası "haritada tam oradaydı" çelişkisi giderildi)
 
 ## Çalışan ve doğrulanmış
 

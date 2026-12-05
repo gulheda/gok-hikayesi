@@ -661,7 +661,7 @@ def test_kule_sahnesi_gorunmez_cisim_icin_tam_orada_bulurdun_demez():
     metin = uret(harita)[1]
     assert "Kulede Ay" in metin
     assert "tam orada bulurdun" not in metin
-    assert "haritada tam oradaydı" in metin
+    assert "ışığa karışmıştı; ama haritada o noktanın hemen yanında duruyordu" in metin
 
 
 def test_bodrum_sahnesi_dip_noktadaki_cisim_icin_gokyuzunde_bulurdun_demez():
@@ -802,3 +802,14 @@ def test_kapi_ve_arka_kapi_sahnesi_ufuktan_uzak_cisim_icin_tam_oradaydi_demez():
     assert "Çoktan batmıştı, ufkun altındaydı" in metin
     assert "haritada tam oradaydı" not in metin
     assert "hemen yanında duruyordu" in metin
+
+
+def test_isiga_karisan_cisim_icin_uzaklik_sonrasi_tam_oradaydi_demez():
+    """Muğla 1978-11-02 18:25: Venüs batı ufkundan 1,2° ötede ve ışığa karışmış; 'tam oradaydı' çelişiyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1978, 11, 2), birth_time=time(18, 25),
+        latitude=37.2153, longitude=28.3636, place_name="Muğla"))
+    metin = uret(harita)[1]
+    assert "ışığa karışmıştı" in metin
+    assert "haritada tam oradaydı" not in metin
+    assert "ışığa karışmıştı; ama haritada o noktanın hemen yanında duruyordu" in metin
