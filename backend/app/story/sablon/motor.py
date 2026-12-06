@@ -288,7 +288,7 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "") -> str:
         for body in b.chart.bodies:
             fark = (body.longitude - alcalan + 180.0) % 360.0 - 180.0
             if body.name_tr == cisim_adi and -8.0 <= fark < 0:
-                return ("Çoktan batmıştı, ufkun altındaydı; gökyüzünde "
+                return ("Batmıştı, ufkun altındaydı; gökyüzünde "
                         "onu göremezdin, ama haritada o noktanın hemen "
                         "yanında duruyordu.")
     gunes = b.chart.body("Sun")

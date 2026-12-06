@@ -1044,3 +1044,20 @@ Açık gözlemler:
 - Eskişehir: gündüz ışığa karışan Merkür/Jüpiter'li ortaklık için "Gökyüzünde de öyleydiler" kabul edilebilir.
 - Diyarbakır/Sivas: belirgin başka hata yok.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 6 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1988-03-21 10:10 Erzurum
+- 2001-07-14 23:30 Antalya
+- 1969-10-09 16:20 Tekirdağ
+- 1994-12-25 06:45 Adana
+
+Bulgu: Erzurum'da arka kapıda Satürn "batı ufkundan yalnızca 1,5 derece ötede"
+iken "Çoktan batmıştı" deniyordu (yakınlıkla çelişki). Düzeltme: "Batmıştı,
+ufkun altındaydı". Test: `test_arka_kapi_ufka_yakin_batmis_cisim_icin_coktan_demez`.
+
+Açık gözlemler:
+- Tekirdağ: Güneş'e gömülü Jüpiter girişte ve ayrı paragrafta iki kez anlatılıyor; tekrar hafif, izlenecek.
+- Antalya/Adana: belirgin başka hata yok.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

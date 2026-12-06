@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 5 Aralık 2026 (Işığa karışan cisim için uzaklık sonrası "haritada tam oradaydı" çelişkisi giderildi)
+Son güncelleme: 6 Aralık 2026 (Arka kapıda ufka yakın batmış cisim için "Çoktan batmıştı" denmiyor)
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,9 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 4 Aralık — Kapı/arka kapı sahnesinde ufuktan uzak cisim için "tam oradaydı" denmiyor (Mersin 05:05, Aydın 13:35).
+Son: 6 Aralık — Arka kapıda ufka yakın batmış cisim için "Çoktan batmıştı" denmiyor (Erzurum 10:10).
+Önceki: 5 Aralık — Işığa karışan cisim için uzaklık sonrası "tam oradaydı" denmiyor (Muğla 18:25).
+Önceki: 4 Aralık — Kapı/arka kapı sahnesinde ufuktan uzak cisim için "tam oradaydı" denmiyor (Mersin 05:05, Aydın 13:35).
 Önceki: 3 Aralık — Bodrum sahnesinde dipten uzak cisim için "tam oradaydı" denmiyor (Trabzon 14:05).
 Önceki: 2 Aralık — Kapı sahnesinde iki cisim adıyla anılıyor, "ikisi" belirsizliği giderildi (Samsun 11:25).
 Önceki: 29 Kasım — Arka kapıda ufuk çizgisindeki cisim için "0,0 derece ötede" denmiyor (Çorum 18:30).

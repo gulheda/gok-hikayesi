@@ -703,7 +703,7 @@ def test_arka_kapi_sahnesi_batmis_cisim_icin_gokyuzunde_bulurdun_demez():
     metin = uret(harita)[1]
     assert "Arka kapıda Ay" in metin
     assert "tam orada bulurdun" not in metin
-    assert "Çoktan batmıştı, ufkun altındaydı" in metin
+    assert "Batmıştı, ufkun altındaydı" in metin
 
 
 def test_gece_gorunmeyen_cisim_isik_icinde_kaybolmus_demez():
@@ -799,7 +799,7 @@ def test_kapi_ve_arka_kapi_sahnesi_ufuktan_uzak_cisim_icin_tam_oradaydi_demez():
         birth_date=date(2005, 2, 27), birth_time=time(13, 35),
         latitude=37.8444, longitude=27.8458, place_name="Aydın"))
     metin = uret(aydin)[1]
-    assert "Çoktan batmıştı, ufkun altındaydı" in metin
+    assert "Batmıştı, ufkun altındaydı" in metin
     assert "haritada tam oradaydı" not in metin
     assert "hemen yanında duruyordu" in metin
 
@@ -813,3 +813,13 @@ def test_isiga_karisan_cisim_icin_uzaklik_sonrasi_tam_oradaydi_demez():
     assert "ışığa karışmıştı" in metin
     assert "haritada tam oradaydı" not in metin
     assert "ışığa karışmıştı; ama haritada o noktanın hemen yanında duruyordu" in metin
+
+
+def test_arka_kapi_ufka_yakin_batmis_cisim_icin_coktan_demez():
+    """Erzurum 1988-03-21 10:10: Satürn batı ufkundan 1,5° ötede; 'Çoktan batmıştı' bu yakınlıkla çelişiyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1988, 3, 21), birth_time=time(10, 10),
+        latitude=39.9055, longitude=41.2658, place_name="Erzurum"))
+    metin = uret(harita)[1]
+    assert "Çoktan batmıştı" not in metin
+    assert "Batmıştı, ufkun altındaydı" in metin
