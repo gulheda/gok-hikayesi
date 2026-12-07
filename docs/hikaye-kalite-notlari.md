@@ -1061,3 +1061,21 @@ Açık gözlemler:
 - Tekirdağ: Güneş'e gömülü Jüpiter girişte ve ayrı paragrafta iki kez anlatılıyor; tekrar hafif, izlenecek.
 - Antalya/Adana: belirgin başka hata yok.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 7 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1980-05-17 09:15 Rize
+- 1997-10-03 21:40 Van
+- 2010-01-28 03:50 Edirne
+- 1958-07-22 15:05 Samsun
+
+Bulgu: Edirne'de kule sahnesinde Satürn "tepeden yalnızca 3,1 derece ötede"
+iken "onu tam orada bulurdun" deniyordu (aynı çelişkinin görünür-cisim
+dalı). Düzeltme: uzaklık ≥1° ise "o noktanın hemen yanında bulurdun". Test:
+`test_kule_sahnesinde_tepeden_uzak_cisim_icin_tam_orada_bulurdun_demez`.
+
+Açık gözlemler:
+- Van: Mars/Plüton hem dümdüz yolda hem gündelik düzen bölgesinde geçiyor; tekrar hafif, izlenecek.
+- Rize/Samsun: belirgin başka hata yok.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

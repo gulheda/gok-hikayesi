@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 6 Aralık 2026 (Arka kapıda ufka yakın batmış cisim için "Çoktan batmıştı" denmiyor)
+Son güncelleme: 7 Aralık 2026 (Kule sahnesinde tepeden uzak cisim için "tam orada bulurdun" denmiyor)
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,7 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 6 Aralık — Arka kapıda ufka yakın batmış cisim için "Çoktan batmıştı" denmiyor (Erzurum 10:10).
+Son: 7 Aralık — Kule sahnesinde tepeden ≥1° uzak cisim için "tam orada bulurdun" denmiyor (Edirne 03:50).
 Önceki: 5 Aralık — Işığa karışan cisim için uzaklık sonrası "tam oradaydı" denmiyor (Muğla 18:25).
 Önceki: 4 Aralık — Kapı/arka kapı sahnesinde ufuktan uzak cisim için "tam oradaydı" denmiyor (Mersin 05:05, Aydın 13:35).
 Önceki: 3 Aralık — Bodrum sahnesinde dipten uzak cisim için "tam oradaydı" denmiyor (Trabzon 14:05).

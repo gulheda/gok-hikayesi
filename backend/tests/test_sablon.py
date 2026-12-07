@@ -823,3 +823,14 @@ def test_arka_kapi_ufka_yakin_batmis_cisim_icin_coktan_demez():
     metin = uret(harita)[1]
     assert "Çoktan batmıştı" not in metin
     assert "Batmıştı, ufkun altındaydı" in metin
+
+
+def test_kule_sahnesinde_tepeden_uzak_cisim_icin_tam_orada_bulurdun_demez():
+    """Edirne 2010-01-28 03:50: Satürn tepeden 3,1° ötede; 'tam orada bulurdun' çelişiyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(2010, 1, 28), birth_time=time(3, 50),
+        latitude=41.6771, longitude=26.5557, place_name="Edirne"))
+    metin = uret(harita)[1]
+    assert "yalnızca 3,1 derece ötede" in metin
+    assert "tam orada bulurdun" not in metin
+    assert "o noktanın hemen yanında bulurdun" in metin

@@ -258,7 +258,8 @@ def bolum_ulke(b: Baglam) -> List[str]:
     return paragraflar
 
 
-def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "") -> str:
+def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "",
+                  derece: str = "") -> str:
     """Açısal noktadaki cismin görünürlüğüne uygun kapanış cümlesi.
 
     Güneş'in ışığında kaybolan cisim (yeni ay, Güneş'e yakın gezegen) için
@@ -298,6 +299,14 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "") -> str:
                 # Önceki cümle noktadan "X derece ötede" der; "tam oradaydı" çelişir.
                 return ("Gökyüzünde onu seçemezdin, ışığa karışmıştı; "
                         "ama haritada o noktanın hemen yanında duruyordu.")
+    try:
+        uzak = float(derece.split()[0].replace(",", ".")) >= 1.0
+    except (ValueError, IndexError):
+        uzak = False
+    if uzak:
+        # Önceki cümle "X derece ötede" der; "tam orada" çelişir.
+        return ("O anda gökyüzüne bakabilseydin, onu o noktanın hemen "
+                "yanında bulurdun.")
     return "O anda gökyüzüne bakabilseydin, onu tam orada bulurdun."
 
 
@@ -356,7 +365,7 @@ def bolum_kapi(b: Baglam) -> List[str]:
         f"{durak_cumlesi} {nokta.varis}; {nokta.ikinci}. "
         f"{buyuk_harf(bulunma(kurgu))} {b.olcumle(cisim_adi)} bekliyordu"
         + (_ufuk_uzaklik_ifadesi(nokta.referans, derece) if derece else "")
-        + f": {rol}. {_kule_kapanis(b, cisim_adi, kurgu)}"
+        + f": {rol}. {_kule_kapanis(b, cisim_adi, kurgu, derece)}"
     )
 
     if len(kullanilan) > 1:
