@@ -794,7 +794,7 @@ def test_kapi_ve_arka_kapi_sahnesi_ufuktan_uzak_cisim_icin_tam_oradaydi_demez():
     metin = uret(mersin)[1]
     assert "Henüz doğmamıştı, ufkun altındaydı" in metin
     assert "haritada tam oradaydı" not in metin
-    assert "hemen yanında duruyordu" in metin
+    assert "ufka yakın bir noktada duruyordu" in metin
     aydin = calculate_chart(BirthInput(
         birth_date=date(2005, 2, 27), birth_time=time(13, 35),
         latitude=37.8444, longitude=27.8458, place_name="Aydın"))
@@ -834,3 +834,13 @@ def test_kule_sahnesinde_tepeden_uzak_cisim_icin_tam_orada_bulurdun_demez():
     assert "yalnızca 3,1 derece ötede" in metin
     assert "tam orada bulurdun" not in metin
     assert "o noktanın hemen yanında bulurdun" in metin
+
+
+def test_kapi_sahnesinde_ufuktan_7_derece_uzak_cisim_icin_hemen_yaninda_demez():
+    """Trabzon 1992-09-09 05:20: Güneş doğu ufkundan 7,9° ötede; 'hemen yanında' abartıydı."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1992, 9, 9), birth_time=time(5, 20),
+        latitude=41.0015, longitude=39.7178, place_name="Trabzon"))
+    metin = uret(harita)[1]
+    assert "doğu ufkundan yalnızca 7,9 derece ötede" in metin
+    assert "ufka yakın bir noktada duruyordu" in metin

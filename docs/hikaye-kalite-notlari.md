@@ -1079,3 +1079,20 @@ Açık gözlemler:
 - Van: Mars/Plüton hem dümdüz yolda hem gündelik düzen bölgesinde geçiyor; tekrar hafif, izlenecek.
 - Rize/Samsun: belirgin başka hata yok.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 8 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1975-02-14 11:30 Kayseri
+- 1992-09-09 05:20 Trabzon
+- 2005-12-01 19:05 Konya
+- 1983-06-30 01:15 Gaziantep
+
+Bulgu: Trabzon'da kapıda Güneş "doğu ufkundan yalnızca 7,9 derece ötede"
+iken "o noktanın hemen yanında duruyordu" deniyordu (abartı). Düzeltme:
+ufuktan ≥3° uzaksa kapı/arka kapıda "ufka yakın bir noktada duruyordu".
+Test: `test_kapi_sahnesinde_ufuktan_7_derece_uzak_cisim_icin_hemen_yaninda_demez`.
+
+Açık gözlemler:
+- Kayseri/Konya/Gaziantep: belirgin başka hata yok (Konya T-kare gerçek, doğrulandı).
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
