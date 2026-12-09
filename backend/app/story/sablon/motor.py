@@ -137,7 +137,13 @@ class Baglam:
         """Saat biliniyorsa günün vakti ('akşamı' vb.), yoksa None."""
         if not self.chart.birth.time_known:
             return None
-        return gunun_vakti(self.chart.birth.birth_time.hour)
+        vakit = gunun_vakti(self.chart.birth.birth_time.hour)
+        # Kış akşamlarında saat "ikindi" aralığında olsa da Güneş batmış
+        # olabilir; açılış, "o akşam" ve kapanış hep aynı vakti söylesin.
+        if self.gunduz is False and vakit in (
+                "öğlesi", "öğleden sonrası", "ikindisi"):
+            return "akşamı"
+        return vakit
 
     @property
     def yer_kisa(self) -> str:

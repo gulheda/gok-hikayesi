@@ -844,3 +844,13 @@ def test_kapi_sahnesinde_ufuktan_7_derece_uzak_cisim_icin_hemen_yaninda_demez():
     metin = uret(harita)[1]
     assert "doğu ufkundan yalnızca 7,9 derece ötede" in metin
     assert "ufka yakın bir noktada duruyordu" in metin
+
+
+def test_kis_ikindisi_gunes_batmissa_her_yerde_ayni_vakit_denir():
+    """Mardin, 27.02.1999 17:45: açılış 'akşamı' diyorsa 'o gece' denmemeli."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1999, 2, 27), birth_time=time(17, 45),
+        latitude=37.3212, longitude=40.7245, place_name="Mardin"))
+    _, govde = uret(harita)
+    assert "27 Şubat 1999 akşamı" in govde
+    assert "o gece" not in govde.lower()

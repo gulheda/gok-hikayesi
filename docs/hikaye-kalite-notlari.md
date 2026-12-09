@@ -1096,3 +1096,22 @@ Test: `test_kapi_sahnesinde_ufuktan_7_derece_uzak_cisim_icin_hemen_yaninda_demez
 Açık gözlemler:
 - Kayseri/Konya/Gaziantep: belirgin başka hata yok (Konya T-kare gerçek, doğrulandı).
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 9 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1971-04-03 12:40 Sivas
+- 2003-08-19 20:10 Malatya
+- 1986-11-05 04:30 Bursa
+- 1999-02-27 17:45 Mardin
+
+Bulgu: Mardin'de açılış "27 Şubat 1999 akşamı" derken Güneş batmış olduğu
+için sahne "o gece üçü birden" diyordu (saat 17 = "ikindisi" aralığı, düzeltme
+yalnızca açılışta yapılmıştı). Düzeltme: akşama çevirme `_vakit()` içine
+alındı; açılış, `an` ve kapanış aynı vakti söylüyor. Test:
+`test_kis_ikindisi_gunes_batmissa_her_yerde_ayni_vakit_denir`.
+
+Açık gözlemler:
+- Bursa 04:30: Güneş'e kavuşan cisimler için "yalnızca bir derece kadar" (gerçek orb 0,52°) hafif kaba; izlenecek.
+- Sivas/Malatya: belirgin başka hata yok.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
