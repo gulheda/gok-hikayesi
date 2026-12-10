@@ -623,8 +623,10 @@ def bolum_yalniz(b: Baglam) -> List[str]:
         return []
     if ad in b.onceki_metin:
         giris = (
-            f"{belirtme(ad, ozel_ad=True)} daha önce görmüştün; ama ülkenin "
-            "geri kalanıyla hiçbir bağı yoktu"
+            # "Geri kalanıyla bağı yok" meclis/kule sahnesinde yan yana
+            # anılmış cisim için çelişir; yalnızca açı bağı olmadığı söylenir.
+            f"{belirtme(ad, ozel_ad=True)} daha önce görmüştün; ama "
+            "kimseyle açı kurmuyordu"
         )
     else:
         giris = (

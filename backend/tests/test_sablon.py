@@ -854,3 +854,16 @@ def test_kis_ikindisi_gunes_batmissa_her_yerde_ayni_vakit_denir():
     _, govde = uret(harita)
     assert "27 Şubat 1999 akşamı" in govde
     assert "o gece" not in govde.lower()
+
+
+def test_yalniz_cisim_mecliste_anildiysa_geri_kalanla_bagi_yoktu_denmez():
+    """Erzurum 1968-03-21 06:05: Satürn Güneş/Merkür/Venüs ile aynı mecliste
+    anılıyor, sonra 'ülkenin geri kalanıyla hiçbir bağı yoktu' deniyordu
+    (çelişki); yalnızca açı bağı olmadığı söylenmeli."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1968, 3, 21), birth_time=time(6, 5),
+        latitude=39.9, longitude=41.27, place_name="Erzurum"))
+    _, govde = uret(harita)
+    assert "geri kalanıyla hiçbir bağı yoktu" not in govde.split(
+        "daha önce görmüştün")[-1][:60]
+    assert "Satürn'ü daha önce görmüştün; ama kimseyle açı kurmuyordu" in govde

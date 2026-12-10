@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 9 Aralık 2026 (Kış ikindisinde Güneş batmışsa açılış, sahne ve kapanış aynı vakti söylüyor)
+Son güncelleme: 10 Aralık 2026 (Yalnız cisim meclis sahnesinde anıldıysa "geri kalanıyla bağı yoktu" denmiyor)
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,7 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 9 Aralık — Kış ikindisinde (Güneş batmış) "akşamı" açılışı ile "o gece" sahnesi tutarsızdı; `_vakit()` birleştirildi (Mardin 17:45).
+Son: 10 Aralık — Erzurum: meclisteki Satürn için "geri kalanıyla hiçbir bağı yoktu" çelişkisi giderildi.
 Önceki: 8 Aralık — Kapı/arka kapıda ufuktan ≥3° uzak (örn. 7,9°) cisim için "ufka yakın bir noktada duruyordu" (Trabzon 05:20).
 Önceki: 5 Aralık — Işığa karışan cisim için uzaklık sonrası "tam oradaydı" denmiyor (Muğla 18:25).
 Önceki: 4 Aralık — Kapı/arka kapı sahnesinde ufuktan uzak cisim için "tam oradaydı" denmiyor (Mersin 05:05, Aydın 13:35).

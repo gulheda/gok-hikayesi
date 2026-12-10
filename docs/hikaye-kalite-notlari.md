@@ -1115,3 +1115,22 @@ Açık gözlemler:
 - Bursa 04:30: Güneş'e kavuşan cisimler için "yalnızca bir derece kadar" (gerçek orb 0,52°) hafif kaba; izlenecek.
 - Sivas/Malatya: belirgin başka hata yok.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 10 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1968-03-21 06:05 Erzurum
+- 1994-12-24 23:10 Antalya
+- 2001-07-07 15:20 Çanakkale
+- 1979-10-29 10:55 Diyarbakır
+- 2012-05-05 00:40 Sinop
+
+Bulgu: Erzurum'da Satürn Güneş/Merkür/Venüs ile aynı mecliste anılıyor, sonra
+"yalnız" sahnesi "ülkenin geri kalanıyla hiçbir bağı yoktu" diyordu
+(çelişki). Düzeltme: önceden anılmış cisim için "kimseyle açı kurmuyordu".
+Test: `test_yalniz_cisim_mecliste_anildiysa_geri_kalanla_bagi_yoktu_denmez`.
+
+Açık gözlemler:
+- Antalya/Çanakkale/Diyarbakır/Sinop: belirgin başka hata yok (Diyarbakır 184° boşluk hesabı doğrulandı).
+- Antalya 23:10: Merkür için "gündüz de gece de kimse göremezdi" hafif abartılı; izlenecek.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
