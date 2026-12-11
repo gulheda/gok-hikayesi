@@ -1134,3 +1134,21 @@ Açık gözlemler:
 - Antalya/Çanakkale/Diyarbakır/Sinop: belirgin başka hata yok (Diyarbakır 184° boşluk hesabı doğrulandı).
 - Antalya 23:10: Merkür için "gündüz de gece de kimse göremezdi" hafif abartılı; izlenecek.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 11 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1989-01-17 08:25 Edirne
+- 1996-08-08 22:45 Van
+- 1977-05-23 13:35 Muğla
+- 2008-10-12 03:50 Ordu
+
+Bulgu: Açılıştaki "en yakın gezegen" cümlesi "0.77 astronomi birimi" diye
+nokta ondalıklı yazılıyordu; metnin geri kalanı Türkçe virgül kullanıyor
+("1,1 derece"). Düzeltme: `gokyuzu.py` ondalık ayracı virgüle çevriliyor.
+Test: `test_en_yakin_gezegen_uzakligi_turkce_ondalik_virgulle_yazilir`.
+
+Açık gözlemler:
+- Edirne/Van/Muğla/Ordu: ev/açısal nokta iddiaları (IC, DSC, MC mesafeleri) elle doğrulandı, tutarlı.
+- Van kulesinde "birkaç adım ötede" denen Uranüs MC'den 6,8° uzak; sınırda, izlenecek.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

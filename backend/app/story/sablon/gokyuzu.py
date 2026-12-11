@@ -210,7 +210,8 @@ def en_yakin_gezegen(chart: NatalChart) -> Optional[GokOlgusu]:
         "en_yakin",
         f"O gün Dünya'ya en yakın gezegen "
         f"{gecmis_kopula(en_yakin.name_tr, ozel_ad=True)}: "
-        f"{en_yakin.distance_au:.2f} astronomi birimi uzaklıkta.",
+        f"{en_yakin.distance_au:.2f}".replace(".", ",")
+        + " astronomi birimi uzaklıkta.",
         onem=40.0, ilgili=(en_yakin.key,),
     )
 

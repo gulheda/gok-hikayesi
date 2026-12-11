@@ -867,3 +867,10 @@ def test_yalniz_cisim_mecliste_anildiysa_geri_kalanla_bagi_yoktu_denmez():
     assert "geri kalanıyla hiçbir bağı yoktu" not in govde.split(
         "daha önce görmüştün")[-1][:60]
     assert "Satürn'ü daha önce görmüştün; ama kimseyle açı kurmuyordu" in govde
+
+
+def test_en_yakin_gezegen_uzakligi_turkce_ondalik_virgulle_yazilir():
+    _, govde = uret(SAATLI)
+    m = re.search(r"(\d+)([.,])(\d+) astronomi birimi", govde)
+    assert m, govde
+    assert m.group(2) == ","
