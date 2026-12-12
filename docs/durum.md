@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 11 Aralık 2026 (En yakın gezegen uzaklığı Türkçe ondalık virgülle yazılıyor)
+Son güncelleme: 12 Aralık 2026 (Gece meclisinde Güneş’ten uzak üyeler “seçilemezlerdi” diye anlatılmıyor)
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,7 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 11 Aralık — Edirne/Van/Muğla/Ordu: "0.77 astronomi birimi" nokta ondalığı virgüle çevrildi.
+Son: 12 Aralık — Kars: Güneş batmış meclisinde Güneş’ten uzak Mars/Plüton için “seçilemezlerdi” denmiyor.
 Önceki: 8 Aralık — Kapı/arka kapıda ufuktan ≥3° uzak (örn. 7,9°) cisim için "ufka yakın bir noktada duruyordu" (Trabzon 05:20).
 Önceki: 5 Aralık — Işığa karışan cisim için uzaklık sonrası "tam oradaydı" denmiyor (Muğla 18:25).
 Önceki: 4 Aralık — Kapı/arka kapı sahnesinde ufuktan uzak cisim için "tam oradaydı" denmiyor (Mersin 05:05, Aydın 13:35).

@@ -596,7 +596,7 @@ def test_gece_meclisi_cumlesi_ozneyi_kaybetmez():
         birth_date=date(1983, 3, 28), birth_time=time(5, 30),
         latitude=36.2, longitude=36.16, place_name="Hatay"))
     metin = uret(harita)[1]
-    assert "seçilemezlerdi" in metin
+    assert "Haritada öyleydiler;" in metin
     assert "yerindeydi: hepsi göğün aynı" in metin
 
 
@@ -874,3 +874,14 @@ def test_en_yakin_gezegen_uzakligi_turkce_ondalik_virgulle_yazilir():
     m = re.search(r"(\d+)([.,])(\d+) astronomi birimi", govde)
     assert m, govde
     assert m.group(2) == ","
+
+
+def test_gece_meclisinde_gunesten_uzak_uyeler_seçilemezlerdi_denmez():
+    """Kars 1991-09-30 18:50: Güneş/Mars/Plüton meclisinde Mars ve Plüton Güneş'ten
+    ~40° uzak; 'Güneş battığı için seçilemezlerdi' demek yanlıştı, yalnız Güneş aranamaz."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1991, 9, 30), birth_time=time(18, 50),
+        latitude=40.6, longitude=43.1, place_name="Kars"))
+    govde = uret(harita)[1]
+    assert "Güneş ufkun altında olduğundan onu gökte bulamazdın" in govde
+    assert "seçilemezlerdi" not in govde

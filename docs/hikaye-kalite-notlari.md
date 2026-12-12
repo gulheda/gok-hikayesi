@@ -1152,3 +1152,22 @@ Açık gözlemler:
 - Edirne/Van/Muğla/Ordu: ev/açısal nokta iddiaları (IC, DSC, MC mesafeleri) elle doğrulandı, tutarlı.
 - Van kulesinde "birkaç adım ötede" denen Uranüs MC'den 6,8° uzak; sınırda, izlenecek.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 12 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1982-06-14 09:15 Trabzon
+- 1991-09-30 18:50 Kars
+- 2005-02-11 02:25 Şanlıurfa
+- 1975-12-01 14:05 Eskişehir
+
+Bulgu: Kars'ta gece meclisi (Güneş, Mars, Plüton) "Güneş ufkun altında
+olduğundan gökyüzünde seçilemezlerdi" diyordu; oysa Mars ve Plüton Güneş'ten
+~40° uzak, Güneş battı diye görünmez olmaz. Düzeltme: üyelerin hepsi Güneş'e
+≤10° yakınsa eski cümle; değilse "onu (Güneş'i) gökte bulamazdın" deniyor.
+Test: `test_gece_meclisinde_gunesten_uzak_uyeler_seçilemezlerdi_denmez`
+(Hatay testi buna uyacak şekilde gevşetildi).
+
+Açık gözlemler:
+- Trabzon/Şanlıurfa/Eskişehir: belirgin başka hata yok. "Kapıyı çalmadan girdin ve konuşma kesilmedi" her meclis sahnesinde aynen geçiyor; kalıp tekrarı, ileride çeşitlendirilebilir.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

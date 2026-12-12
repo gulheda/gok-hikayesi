@@ -454,10 +454,28 @@ def bolum_meclis(b: Baglam) -> List[str]:
         )
     if "Güneş" in adlar and b.gunduz is False:
         # Güneş ufkun altındaysa "o gece üçü birden gökyüzünde" yanlış olur.
-        gokyuzu_cumlesi = (
-            "Haritada öyleydiler; Güneş ufkun altında olduğundan gökyüzünde "
-            f"seçilemezlerdi ama diziliş yerindeydi: hepsi {dilim}"
+        gunes_b = b.chart.body("Sun")
+        digerleri = [
+            c for c in b.chart.bodies
+            if c.name_tr in adlar and c.key != "Sun"
+        ]
+        hepsi_gunese_yakin = bool(gunes_b) and all(
+            angular_separation(c.longitude, gunes_b.longitude)
+            <= gokyuzu.GORUNMEZLIK_SINIRI
+            for c in digerleri
         )
+        if hepsi_gunese_yakin:
+            gokyuzu_cumlesi = (
+                "Haritada öyleydiler; Güneş ufkun altında olduğundan "
+                f"gökyüzünde seçilemezlerdi ama diziliş yerindeydi: hepsi {dilim}"
+            )
+        else:
+            # Güneş'ten uzak üyeler Güneş battı diye görünmez olmaz;
+            # yalnızca Güneş'in kendisi gökte aranamaz.
+            gokyuzu_cumlesi = (
+                "Haritada öyleydiler; Güneş ufkun altında olduğundan onu "
+                f"gökte bulamazdın, ama diziliş yerindeydi: hepsi {dilim}"
+            )
     else:
         gokyuzu_cumlesi = (
             f"Gökyüzünde de öyleydiler: {b.an} "
