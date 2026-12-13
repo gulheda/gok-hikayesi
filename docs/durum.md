@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 12 Aralık 2026 (Gece meclisinde Güneş’ten uzak üyeler “seçilemezlerdi” diye anlatılmıyor)
+Son güncelleme: 13 Aralık 2026 (En dar açı sahnesinde kare açısı için "dümdüz yol" yerine kavşak imgesi)
 
 ## Çalışan ve doğrulanmış
 

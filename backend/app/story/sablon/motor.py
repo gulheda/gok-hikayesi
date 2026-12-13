@@ -618,8 +618,17 @@ def bolum_bag(b: Baglam) -> List[str]:
             "Yolun iki ucu da yerinden kımıldamadığı için yürümek "
             "kolaydı — zor olan, nereye gittiğini bilmemekti."
         )
+    giris = "Ülkeden geçen dümdüz bir yol vardı ve o yolu yürüdün"
+    if en_dar.type_key == "square":
+        # 90° dik açıdır, düz hat değil: "dümdüz yol" ve "yürümek kolaydı"
+        # gerilimli bir açıyla çelişir.
+        giris = "Ülkede iki yol dik açıyla kesişiyordu ve o kavşakta durdun"
+        sonuc = (
+            "Yolların uçları birbirine dönmüyordu; kavşakta durmak "
+            "kolaydı — zor olan, hangi yöne yürüyeceğini seçmekti."
+        )
     return [
-        f"Ülkeden geçen dümdüz bir yol vardı ve o yolu yürüdün: {iliski}."
+        f"{giris}: {iliski}."
         + konumlar
         + f" Tam açıdan sapma {sapma}; ülkedeki hiçbir şey bu kadar düzgün "
         "değildi. "

@@ -885,3 +885,15 @@ def test_gece_meclisinde_gunesten_uzak_uyeler_seçilemezlerdi_denmez():
     govde = uret(harita)[1]
     assert "Güneş ufkun altında olduğundan onu gökte bulamazdın" in govde
     assert "seçilemezlerdi" not in govde
+
+
+def test_kare_acisi_icin_dumduz_yol_denmez():
+    """Rize 1985-03-08 07:10: en dar açı Ay–Neptün karesi (90°); 'dümdüz yol'
+    ve 'yürümek kolaydı' dik açıyla çelişir, kavşak imgesi kullanılmalı."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1985, 3, 8), birth_time=time(7, 10),
+        latitude=41.02, longitude=40.52, place_name="Rize"))
+    _, govde = uret(harita)
+    assert "dümdüz bir yol" not in govde
+    assert "dik açıyla kesişiyordu" in govde
+    assert "yürümek kolaydı" not in govde

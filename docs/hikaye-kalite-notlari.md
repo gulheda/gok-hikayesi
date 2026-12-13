@@ -1171,3 +1171,23 @@ Test: `test_gece_meclisinde_gunesten_uzak_uyeler_seçilemezlerdi_denmez`
 Açık gözlemler:
 - Trabzon/Şanlıurfa/Eskişehir: belirgin başka hata yok. "Kapıyı çalmadan girdin ve konuşma kesilmedi" her meclis sahnesinde aynen geçiyor; kalıp tekrarı, ileride çeşitlendirilebilir.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 13 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1985-03-08 07:10 Rize
+- 1972-10-14 21:35 Aydın
+- 2018-01-29 12:05 Nevşehir
+- 1996-06-21 05:15 Hakkâri
+
+Bulgu: En dar açı sahnesi her açı türünde "Ülkeden geçen dümdüz bir yol vardı…
+yürümek kolaydı" diyordu; kare (90°) için ("aynı anda haklı olamazdı") bu
+çelişkili (Rize: Ay–Neptün, Aydın: Jüpiter–Plüton). Düzeltme: kare açısında
+"iki yol dik açıyla kesişiyordu, kavşakta durdun… zor olan hangi yöne
+yürüyeceğini seçmekti". Test: `test_kare_acisi_icin_dumduz_yol_denmez`.
+
+Açık gözlemler:
+- Kavuşum için de "yolun iki ucu" imgesi zayıf (ikisi aynı noktada); izlenecek.
+- Nevşehir (çocuk tonu): "Geldiği yerde kimseyi bulamaz" kip uyumsuz (geniş zaman, anlatı geçmiş); izlenecek.
+- Hakkâri/Nevşehir/Aydın: başka belirgin hata yok.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
