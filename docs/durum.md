@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 13 Aralık 2026 (En dar açı sahnesinde kare açısı için "dümdüz yol" yerine kavşak imgesi)
+Son güncelleme: 14 Aralık 2026 (Yalnız Neptün cümlesi geçmiş zamana çekildi)
 
 ## Çalışan ve doğrulanmış
 

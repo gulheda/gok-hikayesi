@@ -105,7 +105,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="sınırları belirsiz, uzaktan bakınca başka görünen kişi",
         fiil="dağılır",
         fiil_anlati="dağılırdı",
-        yalnizken="kimse onun orada olduğundan emin olamaz",
+        yalnizken="kimse onun orada olduğundan emin olamazdı",
         gerilerken="her sabah aynı işe başlar, her akşam biraz geriden bırakır",
     ),
     "Pluto": Karakter(

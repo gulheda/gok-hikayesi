@@ -897,3 +897,14 @@ def test_kare_acisi_icin_dumduz_yol_denmez():
     assert "dümdüz bir yol" not in govde
     assert "dik açıyla kesişiyordu" in govde
     assert "yürümek kolaydı" not in govde
+
+
+def test_yalniz_neptun_gecmis_zamanla_anlatilir():
+    """Gaziantep 2001-11-22 00:30: Neptün yolun kenarında yalnız; anlatı geçmiş
+    zamanda akarken 'emin olamaz' (geniş zaman) kip uyumsuzluğu yaratıyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(2001, 11, 22), birth_time=time(0, 30),
+        latitude=37.07, longitude=37.38, place_name="Gaziantep"))
+    _, govde = uret(harita)
+    assert "emin olamazdı" in govde
+    assert "emin olamaz." not in govde

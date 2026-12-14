@@ -1191,3 +1191,22 @@ Açık gözlemler:
 - Nevşehir (çocuk tonu): "Geldiği yerde kimseyi bulamaz" kip uyumsuz (geniş zaman, anlatı geçmiş); izlenecek.
 - Hakkâri/Nevşehir/Aydın: başka belirgin hata yok.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 14 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1968-04-03 16:40 Konya
+- 2001-11-22 00:30 Gaziantep
+- 1993-07-19 11:20 Samsun
+- 1980-02-27 19:55 Erzurum
+
+Bulgu: Gaziantep'te yolun kenarındaki yalnız Neptün için "kimse onun orada
+olduğundan emin olamaz" geniş zamanda kalıyordu; anlatı geçmiş zamanda (13
+Aralık'ta da gözlenmişti). Düzeltme: `sozluk.py` Neptün `yalnizken` →
+"emin olamazdı". Test: `test_yalniz_neptun_gecmis_zamanla_anlatilir`.
+
+Açık gözlemler:
+- Erzurum: aynı Mars–Jüpiter çifti hem "dümdüz yol"da hem meclis sahnesinde anılıyor (kavuşum + meclis çakışması); izlenecek.
+- Diğer yalnızken cümleleri ("anlatmaz", "bulamaz") karakter huyu olarak geniş zamanda; tutarsız ama kabul edilebilir.
+- Konya/Samsun: ufuk ve açı iddiaları elle doğrulandı, tutarlı.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
