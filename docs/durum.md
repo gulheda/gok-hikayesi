@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 14 Aralık 2026 (Yalnız Neptün cümlesi geçmiş zamana çekildi)
+Son güncelleme: 15 Aralık 2026 (Büyük üçgen sahnesi en sıkı üçlüyü anlatıyor)
 
 ## Çalışan ve doğrulanmış
 

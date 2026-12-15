@@ -1210,3 +1210,22 @@ Açık gözlemler:
 - Diğer yalnızken cümleleri ("anlatmaz", "bulamaz") karakter huyu olarak geniş zamanda; tutarsız ama kabul edilebilir.
 - Konya/Samsun: ufuk ve açı iddiaları elle doğrulandı, tutarlı.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 15 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1990-05-04 10:30 Bursa
+- 1971-11-09 23:50 Mersin
+- 2012-03-21 15:15 Kayseri
+- 1999-08-17 03:02 Kocaeli
+
+Bulgu: "Kapalı devre" sahnesi (büyük üçgen) en sıkı üçlüyü değil, ilk
+bulunanı anlatıyordu. Bursa'da Ay–Merkür–Neptün (toplam orb ≈3,7°) varken
+gevşek Ay–Merkür–Uranüs (≈7,3°) seçiliyordu. Düzeltme: `desenler.buyuk_ucgen`
+toplam orbu en küçük üçlüyü seçiyor. Test:
+`test_buyuk_ucgen_en_siki_ucluyu_secer`.
+
+Açık gözlemler:
+- Mersin/Kocaeli: kare ve T-kare sahneleri tutarlı; "Kapıyı çalmadan girdin" kalıbı yine tekrarlıyor.
+- Bursa: "Ülkede bir kişi daha vardı" + sonra "Merkür ise…" aynı cismi iki sahnede anıyor; izlenecek.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

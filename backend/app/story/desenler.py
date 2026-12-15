@@ -211,20 +211,30 @@ def buyuk_ucgen(chart: NatalChart) -> Optional[Desen]:
         baglar.setdefault(a.body_a, set()).add(a.body_b)
         baglar.setdefault(a.body_b, set()).add(a.body_a)
 
+    orb = {frozenset((a.body_a, a.body_b)): a.orb for a in ucgenler}
+    en_iyi = None
     for x, komsular in baglar.items():
         for y in komsular:
             for z in komsular:
-                if y >= z:
+                if y >= z or z not in baglar.get(y, set()):
                     continue
-                if z in baglar.get(y, set()):
-                    adlar = [chart.body(k) for k in (x, y, z)]
-                    isimler = ", ".join(b.name_tr for b in adlar if b)
-                    return Desen(
-                        "buyuk_ucgen",
-                        f"Büyük üçgen deseni: {isimler} birbirine üçgen açı "
-                        "yapıyor; üçü kapalı bir devre kuruyor.",
-                        (x, y, z),
-                    )
+                uclu = frozenset((x, y, z))
+                # Aynı üçlü üç köşeden de bulunur; sıralı anahtar sabit kalsın.
+                toplam = (orb[frozenset((x, y))] + orb[frozenset((x, z))]
+                          + orb[frozenset((y, z))])
+                anahtar = (round(toplam, 6), tuple(sorted(uclu)))
+                if en_iyi is None or anahtar < en_iyi[0]:
+                    en_iyi = (anahtar, (x, y, z))
+    if en_iyi:
+        x, y, z = en_iyi[1]
+        adlar = [chart.body(k) for k in (x, y, z)]
+        isimler = ", ".join(b.name_tr for b in adlar if b)
+        return Desen(
+            "buyuk_ucgen",
+            f"Büyük üçgen deseni: {isimler} birbirine üçgen açı "
+            "yapıyor; üçü kapalı bir devre kuruyor.",
+            (x, y, z),
+        )
     return None
 
 

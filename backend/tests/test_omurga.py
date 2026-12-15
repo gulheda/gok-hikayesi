@@ -125,3 +125,21 @@ def test_duyarli_yapida_kesin_yuzde_yazilmaz():
     ilk_satir = next(s for s in satirlar if s.startswith("1."))
     assert "oran belirsiz" in ilk_satir
     assert "%2" not in ilk_satir
+
+
+def test_buyuk_ucgen_en_siki_ucluyu_secer():
+    from app.story.desenler import buyuk_ucgen
+    bursa = calculate_chart(BirthInput(
+        birth_date=date(1990, 5, 4), birth_time=time(10, 30),
+        latitude=40.1885, longitude=29.061, place_name="Bursa"))
+    desen = buyuk_ucgen(bursa)
+    assert desen is not None
+    ucgenler = {frozenset((a.body_a, a.body_b)): a.orb
+                for a in bursa.aspects if a.type_key == "trine"}
+    secilen = list(desen.ilgili)
+    assert secilen is not None
+    x, y, z = secilen
+    toplam = (ucgenler[frozenset((x, y))] + ucgenler[frozenset((x, z))]
+              + ucgenler[frozenset((y, z))])
+    # Ay–Merkür–Neptün (≈3,7°) gevşek Ay–Merkür–Uranüs (≈7,3°) yerine seçilmeli.
+    assert "Neptune" in secilen and toplam < 5
