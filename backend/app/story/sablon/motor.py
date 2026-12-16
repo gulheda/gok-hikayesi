@@ -309,10 +309,14 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "",
                 return ("Gökyüzünde onu seçemezdin, ışığa karışmıştı; "
                         "ama haritada o noktanın hemen yanında duruyordu.")
     try:
-        uzak = float(derece.split()[0].replace(",", ".")) >= 1.0
+        mesafe = float(derece.split()[0].replace(",", "."))
     except (ValueError, IndexError):
-        uzak = False
-    if uzak:
+        mesafe = 0.0
+    if mesafe >= 3.0:
+        # 3°'den uzaksa "hemen yanında" abartıdır (ufuk sahnelerindeki gibi).
+        return ("O anda gökyüzüne bakabilseydin, onu o noktanın "
+                "çevresinde bulurdun.")
+    if mesafe >= 1.0:
         # Önceki cümle "X derece ötede" der; "tam orada" çelişir.
         return ("O anda gökyüzüne bakabilseydin, onu o noktanın hemen "
                 "yanında bulurdun.")

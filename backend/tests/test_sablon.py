@@ -833,7 +833,19 @@ def test_kule_sahnesinde_tepeden_uzak_cisim_icin_tam_orada_bulurdun_demez():
     metin = uret(harita)[1]
     assert "yalnızca 3,1 derece ötede" in metin
     assert "tam orada bulurdun" not in metin
-    assert "o noktanın hemen yanında bulurdun" in metin
+    assert "o noktanın çevresinde bulurdun" in metin
+    assert "hemen yanında bulurdun" not in metin
+
+
+def test_kapi_sahnesinde_ufuktan_6_derece_uzak_cisim_icin_hemen_yaninda_bulurdun_demez():
+    """Sivas 1982-09-12 06:45: Güneş ufuktan 6,2° ötede; 'hemen yanında bulurdun' abartıydı."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1982, 9, 12), birth_time=time(6, 45),
+        latitude=39.7477, longitude=37.0179, place_name="Sivas"))
+    metin = uret(harita)[1]
+    assert "ufkundan yalnızca 6,2 derece ötede" in metin
+    assert "hemen yanında bulurdun" not in metin
+    assert "çevresinde bulurdun" in metin
 
 
 def test_kapi_sahnesinde_ufuktan_7_derece_uzak_cisim_icin_hemen_yaninda_demez():

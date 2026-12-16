@@ -1229,3 +1229,24 @@ Açık gözlemler:
 - Mersin/Kocaeli: kare ve T-kare sahneleri tutarlı; "Kapıyı çalmadan girdin" kalıbı yine tekrarlıyor.
 - Bursa: "Ülkede bir kişi daha vardı" + sonra "Merkür ise…" aynı cismi iki sahnede anıyor; izlenecek.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 16 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1982-09-12 06:45 Sivas
+- 1975-01-30 13:20 Van
+- 2005-06-05 22:10 Antalya
+- 1988-12-24 17:05 Edirne
+
+Bulgu: Kapı/arka kapı sahnesinde cisim ufuktan 6,2° (Sivas, Güneş) ve 4,0°
+(Van, Mars) uzaktayken kapanış "o noktanın hemen yanında bulurdun" diyordu
+(`_kule_kapanis` genel dalı yalnız ≥1° ayrımı yapıyordu). Düzeltme: ≥3° için
+"o noktanın çevresinde bulurdun". Testler:
+`test_kapi_sahnesinde_ufuktan_6_derece_uzak_cisim_icin_hemen_yaninda_bulurdun_demez`,
+Edirne testi güncellendi.
+
+Açık gözlemler:
+- Antalya/Edirne: "Merkür/Satürn ... hiçbiri seçilemiyordu" ve "yalnız değildi, birkaç adım ötede" tutarlı; belirgin hata yok.
+- Edirne: "Aynı Satürn bir kez daha karşına çıktı" + "Satürn de oradaydı" Satürn üç sahnede anılıyor; izlenecek.
+- Sivas: "bodrumda Neptün bekliyordu" cümlesi dipten uzaklık vermiyor; izlenecek.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 15 Aralık 2026 (Büyük üçgen sahnesi en sıkı üçlüyü anlatıyor)
+Son güncelleme: 16 Aralık 2026 (Kapı sahnesinde ufuktan ≥3° uzak cisim için kapanış "çevresinde bulurdun" diyor)
 
 ## Çalışan ve doğrulanmış
 
