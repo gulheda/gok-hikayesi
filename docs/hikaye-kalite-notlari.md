@@ -1250,3 +1250,24 @@ Açık gözlemler:
 - Edirne: "Aynı Satürn bir kez daha karşına çıktı" + "Satürn de oradaydı" Satürn üç sahnede anılıyor; izlenecek.
 - Sivas: "bodrumda Neptün bekliyordu" cümlesi dipten uzaklık vermiyor; izlenecek.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 17 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1979-05-23 09:40 Trabzon
+- 1994-02-11 18:25 Diyarbakır
+- 2008-08-08 02:50 Eskişehir
+- 1966-12-01 14:00 Malatya
+
+Bulgu: Bodrum sahnesi kapanışı dipten 3,5° (Malatya, Ay) ve 3,9° uzaktaki
+cisim için bile "haritada o noktanın hemen yanında duruyordu" diyordu; kapı/kule
+sahnelerinde ≥3° için yapılan düzeltme bodruma uygulanmamıştı. Düzeltme:
+`_kule_kapanis` bodrum dalında ≥3° için "o noktanın çevresinde duruyordu".
+Testler: `test_bodrum_sahnesinde_dipten_3_derece_uzak_cisim_icin_hemen_yaninda_demez`,
+3,9° testi güncellendi.
+
+Açık gözlemler:
+- Diyarbakır: Merkür gerileme sahnesinde zaman kipi karışık ("geri getirir"); karakter huyu olarak kabul edildi.
+- Eskişehir: Mars–Uranüs karşıtı (orb 0,8°) hiç anlatılmadı, yalnız meclis sahnesi var; hikâye kısa kalıyor, izlenecek.
+- Trabzon/Diyarbakır: ufuk ve görünürlük iddiaları tutarlı.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

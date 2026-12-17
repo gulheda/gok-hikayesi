@@ -278,8 +278,14 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "",
         # fiziksel olarak yanlış olur.
         # Cümle hemen önce "dipten X derece ötede" diyor; "tam oradaydı" ile
         # (örn. 3,9 derece) çelişmesin.
+        try:
+            uzak = float(derece.split()[0].replace(",", ".")) >= 3.0
+        except (ValueError, IndexError):
+            uzak = False
+        yer = ("o noktanın çevresinde duruyordu." if uzak
+               else "o noktanın hemen yanında duruyordu.")
         return ("Gökyüzünden bakınca onu hiç göremezdin, yerin altındaydı; "
-                "ama haritada o noktanın hemen yanında duruyordu.")
+                "ama haritada " + yer)
     if kurgu == "kapı" and b.chart.houses.ascendant is not None:
         # Boylamı Yükselen'den büyük cisim henüz doğmamıştır (ufkun altında).
         # Önceki cümle "ufuktan X derece ötede" der; "tam oradaydı" çelişir.

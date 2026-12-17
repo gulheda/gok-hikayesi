@@ -783,7 +783,7 @@ def test_bodrum_sahnesi_dipten_uzak_cisim_icin_tam_oradaydi_demez():
     assert "Bodrumda Satürn" in metin
     assert "yerin altındaydı" in metin
     assert "haritada tam oradaydı" not in metin
-    assert "hemen yanında duruyordu" in metin
+    assert "o noktanın çevresinde duruyordu" in metin
 
 
 def test_kapi_ve_arka_kapi_sahnesi_ufuktan_uzak_cisim_icin_tam_oradaydi_demez():
@@ -920,3 +920,14 @@ def test_yalniz_neptun_gecmis_zamanla_anlatilir():
     _, govde = uret(harita)
     assert "emin olamazdı" in govde
     assert "emin olamaz." not in govde
+
+
+def test_bodrum_sahnesinde_dipten_3_derece_uzak_cisim_icin_hemen_yaninda_demez():
+    """Malatya 1966-12-01 14:00: Ay dipten 3,5° ötede; 'hemen yanında duruyordu' abartıydı."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1966, 12, 1), birth_time=time(14, 0),
+        latitude=38.3552, longitude=38.3095, place_name="Malatya"))
+    metin = uret(harita)[1]
+    assert "dibinden yalnızca 3,5 derece ötede" in metin
+    assert "ama haritada o noktanın çevresinde duruyordu" in metin
+    assert "ama haritada o noktanın hemen yanında duruyordu" not in metin
