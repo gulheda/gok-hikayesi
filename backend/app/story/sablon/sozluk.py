@@ -41,7 +41,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="ülkenin adını taşıyan, doğrudan bakılamayan kişi",
         fiil="yönetir",
         fiil_anlati="yönetirdi",
-        yalnizken="kimseye danışmadan karar verir, çünkü danışacak kimsesi yoktur",
+        yalnizken="kimseye danışmadan karar verirdi, çünkü danışacak kimsesi yoktu",
         gerilerken="",
     ),
     "Moon": Karakter(
@@ -49,7 +49,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="gelenin yüzüne bakan, her ay biçim değiştiren kişi",
         fiil="izler",
         fiil_anlati="izlerdi",
-        yalnizken="baktığı şeyi kimseye anlatmaz",
+        yalnizken="baktığı şeyi kimseye anlatmazdı",
         gerilerken="",
     ),
     "Mercury": Karakter(
@@ -57,7 +57,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="haber taşıyan, cümlelerini hep birine bitirten kişi",
         fiil="taşır",
         fiil_anlati="taşırdı",
-        yalnizken="taşıdığı haberi verecek kimse bulamaz",
+        yalnizken="taşıdığı haberi verecek kimse bulamazdı",
         gerilerken="götürdüğü haberi yolun yarısından geri getirir",
     ),
     "Venus": Karakter(
@@ -65,7 +65,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="neyin saklanmaya değer olduğuna karar veren kişi",
         fiil="seçer",
         fiil_anlati="seçerdi",
-        yalnizken="seçtiklerini kendine saklar",
+        yalnizken="seçtiklerini kendine saklardı",
         gerilerken="bir kez verdiği kararı sessizce geri alır",
     ),
     "Mars": Karakter(
@@ -73,7 +73,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="beklemeyen, kapıyı çalmadan giren kişi",
         fiil="gelir",
         fiil_anlati="gelirdi",
-        yalnizken="geldiği yerde kimseyi bulamaz",
+        yalnizken="geldiği yerde kimseyi bulamazdı",
         gerilerken="vardığı yerden geri döner, ama neden döndüğünü söylemez",
     ),
     "Jupiter": Karakter(
@@ -81,7 +81,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="ülkenin büyüklüğünden yüksek sesle söz eden kişi",
         fiil="anlatır",
         fiil_anlati="anlatırdı",
-        yalnizken="anlattığını doğrulayacak kimse yoktur",
+        yalnizken="anlattığını doğrulayacak kimse yoktu",
         gerilerken="anlattığı ülkeye kendi de inanmamaya başlar",
     ),
     "Saturn": Karakter(
@@ -89,7 +89,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="sayan, ölçen ve gerektiğinde hayır diyen kişi",
         fiil="sayar",
         fiil_anlati="sayardı",
-        yalnizken="saydığı şeyi kimseye bildirmez",
+        yalnizken="saydığı şeyi kimseye bildirmezdi",
         gerilerken="verdiği sözün süresini uzatır",
     ),
     "Uranus": Karakter(
@@ -97,7 +97,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="kurulu düzeni sebepsiz bozan kişi",
         fiil="bozar",
         fiil_anlati="bozardı",
-        yalnizken="bozacak bir düzen bulamaz",
+        yalnizken="bozacak bir düzen bulamazdı",
         gerilerken="yüzü ileriye dönüktür ama adımları geriye gider",
     ),
     "Neptune": Karakter(
@@ -113,7 +113,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         rol="her şeyi parçalarına ayırıp yeniden kuran kişi",
         fiil="söker",
         fiil_anlati="sökerdi",
-        yalnizken="söktüğü şeyi yeniden kuracak kimsesi yoktur",
+        yalnizken="söktüğü şeyi yeniden kuracak kimsesi yoktu",
         gerilerken="bitirmeden bırakır ve bir öncekine döner",
     ),
 }

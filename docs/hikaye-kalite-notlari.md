@@ -1271,3 +1271,23 @@ Açık gözlemler:
 - Eskişehir: Mars–Uranüs karşıtı (orb 0,8°) hiç anlatılmadı, yalnız meclis sahnesi var; hikâye kısa kalıyor, izlenecek.
 - Trabzon/Diyarbakır: ufuk ve görünürlük iddiaları tutarlı.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 18 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1985-03-14 07:15 Konya
+- 1993-10-27 20:40 Samsun
+- 1978-07-02 12:00 Erzurum
+- 2001-01-19 04:30 Gaziantep
+
+Bulgu: Mecliste anılmış, açısız cisim sahnesinde "kimseyle açı kurmuyordu"
+geçmiş zamanla başlayıp "Taşıdığı haberi verecek kimse bulamaz." diye geniş
+zamanla bitiyordu (`sozluk.KARAKTERLER[*].yalnizken` yalnız Neptün için geçmişti).
+Düzeltme: dokuz karakterin hepsi geçmiş zamana alındı. Test:
+`test_yalniz_cisim_cumlesi_gecmis_zamanda`.
+
+Açık gözlemler:
+- Konya/Samsun: "Kapıyı çalmadan girdin" kalıbı yine her mecliste; kalıp çeşitliliği izlenecek.
+- Erzurum: Merkür gerileme/yalnız cümlesi dışında tutarlı; Güneş–Mars altmışlık sahnesi iyi.
+- Gaziantep: "TEK BİR BÖLGEDE TOPLANANLAR" başlığı ve meclis tutarlı.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

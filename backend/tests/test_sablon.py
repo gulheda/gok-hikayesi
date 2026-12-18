@@ -931,3 +931,11 @@ def test_bodrum_sahnesinde_dipten_3_derece_uzak_cisim_icin_hemen_yaninda_demez()
     assert "dibinden yalnızca 3,5 derece ötede" in metin
     assert "ama haritada o noktanın çevresinde duruyordu" in metin
     assert "ama haritada o noktanın hemen yanında duruyordu" not in metin
+
+
+def test_yalniz_cisim_cumlesi_gecmis_zamanda():
+    """Anlatı geçmiş zamanlı; 'yalnızken' huyları da -dı/-di ile bitmeli."""
+    from app.story.sablon.sozluk import KARAKTERLER
+
+    for ad, k in KARAKTERLER.items():
+        assert k.yalnizken.endswith(("dı", "di", "du", "dü", "tı", "ti", "tu", "tü")), (ad, k.yalnizken)
