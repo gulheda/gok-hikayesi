@@ -939,3 +939,13 @@ def test_yalniz_cisim_cumlesi_gecmis_zamanda():
 
     for ad, k in KARAKTERLER.items():
         assert k.yalnizken.endswith(("dı", "di", "du", "dü", "tı", "ti", "tu", "tü")), (ad, k.yalnizken)
+
+
+def test_gunduz_arka_kapida_gezegen_icin_gokte_bulurdun_demez():
+    """Bolu 1969-02-25 10:10: Mars batı ufkunda ama gündüz; kapanış 'hiçbiri seçilemiyordu' derken 'tam orada bulurdun' çelişiyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1969, 2, 25), birth_time=time(10, 10),
+        latitude=40.7358, longitude=31.6061, place_name="Bolu"))
+    metin = uret(harita)[1]
+    assert "tam orada bulurdun" not in metin
+    assert "Gün ışığında onu seçemezdin; ama haritada o noktada duruyordu" in metin

@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 18 Aralık 2026 (Yalnız kalan cisim cümleleri geçmiş zamanda)
+Son güncelleme: 19 Aralık 2026 (Gündüz arka kapıda gezegen "gökte bulurdun" demiyor)
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,7 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 18 Aralık — Mecliste anılmış yalnız cisim sahnesinde "bulamaz/yoktur" gibi geniş zaman kalmadı; tüm karakterlerin `yalnizken` metni geçmiş zamanda (Erzurum 12:00).
+Son: 19 Aralık — Gündüz ufuktaki gezegen için kapanış "gün ışığında seçemezdin" diyor, "tam orada bulurdun" demiyor (Bolu 10:10).
 Önceki: 12 Aralık — Kars: Güneş batmış meclisinde Güneş’ten uzak Mars/Plüton için “seçilemezlerdi” denmiyor.
 Önceki: 8 Aralık — Kapı/arka kapıda ufuktan ≥3° uzak (örn. 7,9°) cisim için "ufka yakın bir noktada duruyordu" (Trabzon 05:20).
 Önceki: 5 Aralık — Işığa karışan cisim için uzaklık sonrası "tam oradaydı" denmiyor (Muğla 18:25).

@@ -1291,3 +1291,25 @@ Açık gözlemler:
 - Erzurum: Merkür gerileme/yalnız cümlesi dışında tutarlı; Güneş–Mars altmışlık sahnesi iyi.
 - Gaziantep: "TEK BİR BÖLGEDE TOPLANANLAR" başlığı ve meclis tutarlı.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 19 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1990-04-08 15:30 Ordu
+- 1972-11-03 23:15 Kars
+- 1997-07-21 05:05 Mardin
+- 1969-02-25 10:10 Bolu
+
+Bulgu: Bolu'da gündüz (Güneş ufkun üstünde) batı ufkundaki Mars için arka kapı
+kapanışı "onu tam orada bulurdun" diyordu; aynı hikâyenin sonu "gündüzdü ve
+hiçbiri seçilemiyordu" diyerek çelişiyordu. Düzeltme: `_kule_kapanis` genel
+dalında gündüz ve cisim Güneş/Ay/Venüs değilse "Gün ışığında onu seçemezdin;
+ama haritada o noktada duruyordu". Test:
+`test_gunduz_arka_kapida_gezegen_icin_gokte_bulurdun_demez`.
+
+Açık gözlemler:
+- Ordu: Venüs–Jüpiter üçgeni (orb 1,42°) anlatılmadı, hikâye 188 kelime; kısa kalıyor, izlenecek.
+- Kars: "Güneş'i daha önce görmüştün" — Güneş ufkun altındayken "görmüştün" biraz çelişkili; izlenecek.
+- Mardin: kapı/arka kapı çifti (Güneş–Neptün karşıtı) "dümdüz yol" sahnesinde yeniden anlatılıyor; izlenecek.
+- "Kapıyı çalmadan girdin" kalıbı hâlâ her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
