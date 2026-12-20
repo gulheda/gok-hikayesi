@@ -319,12 +319,13 @@ def _kule_kapanis(b: "Baglam", cisim_adi: str, kurgu: str = "",
     except (ValueError, IndexError):
         mesafe = 0.0
     if b.gunduz is True:
-        # Güneş ufkun üstündeyken parlak gezegenler (Güneş, Ay, Venüs hariç)
+        # Güneş ufkun üstündeyken gezegenler (Güneş, Ay hariç; Venüs dahil:
+        # kapanış "hiçbiri seçilemiyordu" der)
         # seçilemez; kapanıştaki "hiçbiri seçilemiyordu" ile "bulurdun"
         # çelişmesin.
         for body in b.chart.bodies:
             if (body.name_tr == cisim_adi
-                    and body.key not in ("Sun", "Moon", "Venus")):
+                    and body.key not in ("Sun", "Moon")):
                 yer = ("o noktanın çevresinde duruyordu." if mesafe >= 3.0
                        else "o noktada duruyordu." if mesafe < 1.0
                        else "o noktanın hemen yanında duruyordu.")

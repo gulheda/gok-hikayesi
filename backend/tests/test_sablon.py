@@ -949,3 +949,13 @@ def test_gunduz_arka_kapida_gezegen_icin_gokte_bulurdun_demez():
     metin = uret(harita)[1]
     assert "tam orada bulurdun" not in metin
     assert "Gün ışığında onu seçemezdin; ama haritada o noktada duruyordu" in metin
+
+
+def test_gunduz_kulede_venus_icin_gokte_bulurdun_demez():
+    """Çanakkale 1999-06-14 16:35: Venüs tepede ama gündüz; kapanış 'hiçbiri seçilemiyordu' derken 'bulurdun' çelişiyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1999, 6, 14), birth_time=time(16, 35),
+        latitude=40.1553, longitude=26.4142, place_name="Çanakkale"))
+    metin = uret(harita)[1]
+    assert "gökyüzüne bakabilseydin" not in metin
+    assert "Gün ışığında onu seçemezdin" in metin

@@ -1313,3 +1313,23 @@ Açık gözlemler:
 - Mardin: kapı/arka kapı çifti (Güneş–Neptün karşıtı) "dümdüz yol" sahnesinde yeniden anlatılıyor; izlenecek.
 - "Kapıyı çalmadan girdin" kalıbı hâlâ her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 20 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1983-09-17 11:20 Rize
+- 1976-03-06 21:50 Sivas
+- 2010-12-31 00:10 Hatay
+- 1999-06-14 16:35 Çanakkale
+
+Bulgu: Çanakkale'de gündüz kulede Venüs için kapanış "gökyüzüne bakabilseydin
+bulurdun" derken hikâyenin sonu "gündüzdü ve hiçbiri seçilemiyordu" diyordu
+(gündüz kuralı Venüs'ü hariç tutuyordu). Düzeltme: gündüz kuralı yalnız
+Güneş ve Ay'ı hariç tutar. Test:
+`test_gunduz_kulede_venus_icin_gokte_bulurdun_demez`.
+
+Açık gözlemler:
+- Gündüz Güneş/Ay açısal noktadayken de kapanış "hiçbiri seçilemiyordu" diyebilir; izlenecek.
+- Sivas/Hatay: "Kapıyı çalmadan girdin" kalıbı yine var.
+- Hatay/Sivas: kapı sahnesi tutarlı.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
