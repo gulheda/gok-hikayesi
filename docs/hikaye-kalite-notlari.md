@@ -1333,3 +1333,22 @@ Açık gözlemler:
 - Sivas/Hatay: "Kapıyı çalmadan girdin" kalıbı yine var.
 - Hatay/Sivas: kapı sahnesi tutarlı.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 21 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1988-05-23 13:45 Adana
+- 1974-12-12 02:20 Trabzon
+- 1995-08-30 18:55 Edirne
+- 2005-02-09 09:30 Van
+
+Bulgu: Edirne'de Jüpiter Tepe'ye 1,1° yakındı, Plüton da aynı noktaya yakın
+sayılıyordu ama Jüpiter'le arası 8,7°'ydi; sahne "oradaydı, birkaç adım
+ötede" diyordu. Düzeltme: aynı açısal noktada olsa da iki cisim 5°'den uzaksa
+"aynı kapının yakınındaydı, ama X ile arasında epey yol vardı" denir. Test:
+`test_ayni_noktada_ama_uzak_ikinci_cisim_icin_birkac_adim_otede_demez`.
+
+Açık gözlemler:
+- Trabzon 02:20 (gece): birden çok cisim için "Güneş'e o kadar yakındı ki hiçbiri görülemiyordu" — gece Güneş zaten ufkun altında, asıl neden o; tek cisim dalındaki gece cümlesi çoklu dalda yok, izlenecek.
+- Adana/Edirne/Van: "Kapıyı çalmadan girdin" kalıbı yine var.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

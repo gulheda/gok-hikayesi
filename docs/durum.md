@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 19 Aralık 2026 (Gündüz arka kapıda gezegen "gökte bulurdun" demiyor)
+Son güncelleme: 21 Aralık 2026 (Kapı sahnesinde uzak ikinci cisim için "birkaç adım ötede" denmiyor)
 
 ## Çalışan ve doğrulanmış
 
@@ -125,3 +125,5 @@ uydurup kaynak başına sınırı tamamen atlayabilir.
 - 22 Kasım 2026: kule sahnesinde Güneş ışığında kaybolan cisim (yeni ay vb.) için 'tam orada bulurdun' yerine 'seçemezdin ama haritada oradaydı' deniyor (Giresun); test eklendi.
 - 17 Aralık 2026: bodrum sahnesi kapanışı dipten ≥3° uzak cisim için 'hemen yanında' demiyor, 'çevresinde' diyor (Malatya); test eklendi.
 - 20 Aralık: gündüz kulede Venüs için 'bulurdun' çelişkisi giderildi (test eklendi).
+
+Son: 21 Aralık — Kapı sahnesinde aynı noktaya yakın ama 5°'den uzak ikinci cisim "birkaç adım ötede" diye anlatılmıyor (Edirne 18:55).

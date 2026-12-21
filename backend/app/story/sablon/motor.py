@@ -402,7 +402,22 @@ def bolum_kapi(b: Baglam) -> List[str]:
     if len(kullanilan) > 1:
         ikinci_imza, ikinci_nokta = kullanilan[1]
         ikinci_adi = ikinci_imza.label.split(",")[0]
+        ayrim = None
         if ikinci_nokta.ad == kurgu:
+            from ...astro.aspects import angular_separation
+            c1 = next((x for x in b.chart.bodies if x.name_tr == cisim_adi), None)
+            c2 = next((x for x in b.chart.bodies if x.name_tr == ikinci_adi), None)
+            if c1 and c2:
+                ayrim = angular_separation(c1.longitude, c2.longitude)
+        if ikinci_nokta.ad == kurgu and ayrim is not None and ayrim > 5.0:
+            # Aynı açısal noktaya yakın ama birbirinden uzak: "birkaç adım
+            # ötede" demek yanlış olur.
+            yer_cumlesi = (
+                f"{ikinci_adi} {de_baglaci(ikinci_adi)} aynı kapının "
+                f"yakınındaydı, ama {cisim_adi} ile arasında epey yol "
+                "vardı; ikisi tek bir bakışa sığmazdı."
+            )
+        elif ikinci_nokta.ad == kurgu:
             yer_cumlesi = (
                 f"Yalnız değildi. {ikinci_adi} {de_baglaci(ikinci_adi)} "
                 "oradaydı, birkaç adım ötede. İkisinin arasından geçtin."

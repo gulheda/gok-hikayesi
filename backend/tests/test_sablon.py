@@ -959,3 +959,14 @@ def test_gunduz_kulede_venus_icin_gokte_bulurdun_demez():
     metin = uret(harita)[1]
     assert "gökyüzüne bakabilseydin" not in metin
     assert "Gün ışığında onu seçemezdin" in metin
+
+
+def test_ayni_noktada_ama_uzak_ikinci_cisim_icin_birkac_adim_otede_demez():
+    """Edirne 1995-08-30 18:55: Jüpiter ile Plüton Tepe'ye yakın ama 8,7° arayla; 'birkaç adım ötede' yanlıştı."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1995, 8, 30), birth_time=time(18, 55),
+        latitude=41.6771, longitude=26.5557, place_name="Edirne"))
+    metin = uret(harita)[1]
+    assert "Plüton" in metin
+    assert "birkaç adım ötede" not in metin
+    assert "arasında epey yol vardı" in metin
