@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 21 Aralık 2026 (Kapı sahnesinde uzak ikinci cisim için "birkaç adım ötede" denmiyor)
+Son güncelleme: 22 Aralık 2026 (Çoklu görünmeyen cisim cümlesi gece Güneş ufkun altındayken "doğup batıyorlardı" der)
 
 ## Çalışan ve doğrulanmış
 

@@ -1352,3 +1352,26 @@ Açık gözlemler:
 - Trabzon 02:20 (gece): birden çok cisim için "Güneş'e o kadar yakındı ki hiçbiri görülemiyordu" — gece Güneş zaten ufkun altında, asıl neden o; tek cisim dalındaki gece cümlesi çoklu dalda yok, izlenecek.
 - Adana/Edirne/Van: "Kapıyı çalmadan girdin" kalıbı yine var.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 22 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1980-06-11 06:40 Malatya
+- 1992-01-29 17:25 Muğla
+- 2003-09-05 22:10 Kayseri
+- 1966-04-17 13:05 Sinop
+
+Bulgu: Muğla'da Güneş ufkun altındayken (akşam) birden çok cisim için
+"Güneş'e o kadar yakındı ki hiçbiri görülemiyordu" deniyordu; asıl neden
+Güneş'le birlikte doğup batmaları (21 Aralık'ta açık gözlem olarak not edilmişti).
+Düzeltme: `gokyuzu.gorunmeyenler` çoklu dalı, Güneş ufkun altındaysa tek cisim
+dalıyla aynı mantıkla "o günlerde gündüz de gece de hiçbiri görülemezdi, çünkü
+Güneş'le birlikte doğup batıyorlardı" der. Test:
+`test_gece_birden_cok_gorunmez_cisim_icin_o_kadar_yakindi_ki_demez`.
+
+Açık gözlemler:
+- Muğla: Ay–Jüpiter karesi (orb 0,01°) hiç anlatılmadı; en sıkı açı atlanıyor olabilir, izlenecek.
+- Sinop: Güneş'e yakın Mars için "Ağırlığını hissettin, gelirdi" cümlesi belirsiz; izlenecek.
+- Kayseri: "...yolun yarısından geri getirir" geniş zaman, anlatı geçmiş zamanda; izlenecek.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

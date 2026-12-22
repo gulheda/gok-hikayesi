@@ -99,12 +99,23 @@ def gorunmeyenler(chart: NatalChart) -> List[GokOlgusu]:
         adlar = [b.name_tr for b, _ in yakinlar]
         liste = ", ".join(adlar[:-1]) + " ile " + adlar[-1]
         en_yakin = yakinlar[0]
-        cumle = (
-            f"{liste} Güneş'e o kadar yakındı ki hiçbiri görülemiyordu; "
-            f"en yakını {en_yakin[0].name_tr}, yalnızca "
-            f"{_derece_yazi(en_yakin[1])} uzakta. Haritada yerlerinde "
-            "duruyorlardı; gökyüzünde ise hiçbiri seçilemiyordu."
-        )
+        if gece:
+            # Güneş zaten ufkun altında: görünmeme nedeni o anki gece değil,
+            # o günlerde Güneş'le birlikte doğup batmaları.
+            cumle = (
+                f"{liste} Güneş'e o kadar yakındı ki o günlerde gündüz de "
+                "gece de hiçbiri görülemezdi, çünkü Güneş'le birlikte doğup "
+                f"batıyorlardı; en yakını {en_yakin[0].name_tr}, yalnızca "
+                f"{_derece_yazi(en_yakin[1])} uzakta. Haritada yerlerinde "
+                "duruyorlardı; gökyüzünde ise hiçbiri seçilemiyordu."
+            )
+        else:
+            cumle = (
+                f"{liste} Güneş'e o kadar yakındı ki hiçbiri görülemiyordu; "
+                f"en yakını {en_yakin[0].name_tr}, yalnızca "
+                f"{_derece_yazi(en_yakin[1])} uzakta. Haritada yerlerinde "
+                "duruyorlardı; gökyüzünde ise hiçbiri seçilemiyordu."
+            )
 
     return [GokOlgusu(
         "gorunmezler", cumle,

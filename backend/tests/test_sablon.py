@@ -970,3 +970,15 @@ def test_ayni_noktada_ama_uzak_ikinci_cisim_icin_birkac_adim_otede_demez():
     assert "Plüton" in metin
     assert "birkaç adım ötede" not in metin
     assert "arasında epey yol vardı" in metin
+
+
+def test_gece_birden_cok_gorunmez_cisim_icin_o_kadar_yakindi_ki_demez():
+    """Güneş ufkun altındayken asıl neden gece değil, Güneş'le doğup batmaları."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1992, 1, 29), birth_time=time(17, 25),
+        latitude=37.2153, longitude=28.3636, place_name="Muğla"))
+    olgular = [o for o in topla(harita, en_fazla=12) if o.anahtar == "gorunmezler"]
+    assert olgular
+    cumle = olgular[0].cumle if hasattr(olgular[0], "cumle") else str(olgular[0])
+    assert "birlikte doğup" in cumle
+    assert "hiçbiri görülemiyordu" not in cumle
