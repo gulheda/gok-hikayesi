@@ -58,7 +58,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         fiil="taşır",
         fiil_anlati="taşırdı",
         yalnizken="taşıdığı haberi verecek kimse bulamazdı",
-        gerilerken="götürdüğü haberi yolun yarısından geri getirir",
+        gerilerken="götürdüğü haberi yolun yarısından geri getirirdi",
     ),
     "Venus": Karakter(
         unvan="Venüs",
@@ -66,7 +66,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         fiil="seçer",
         fiil_anlati="seçerdi",
         yalnizken="seçtiklerini kendine saklardı",
-        gerilerken="bir kez verdiği kararı sessizce geri alır",
+        gerilerken="bir kez verdiği kararı sessizce geri alırdı",
     ),
     "Mars": Karakter(
         unvan="Mars",
@@ -74,7 +74,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         fiil="gelir",
         fiil_anlati="gelirdi",
         yalnizken="geldiği yerde kimseyi bulamazdı",
-        gerilerken="vardığı yerden geri döner, ama neden döndüğünü söylemez",
+        gerilerken="vardığı yerden geri dönerdi, ama neden döndüğünü söylemezdi",
     ),
     "Jupiter": Karakter(
         unvan="Jüpiter",
@@ -82,7 +82,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         fiil="anlatır",
         fiil_anlati="anlatırdı",
         yalnizken="anlattığını doğrulayacak kimse yoktu",
-        gerilerken="anlattığı ülkeye kendi de inanmamaya başlar",
+        gerilerken="anlattığı ülkeye kendi de inanmamaya başlardı",
     ),
     "Saturn": Karakter(
         unvan="Satürn",
@@ -90,7 +90,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         fiil="sayar",
         fiil_anlati="sayardı",
         yalnizken="saydığı şeyi kimseye bildirmezdi",
-        gerilerken="verdiği sözün süresini uzatır",
+        gerilerken="verdiği sözün süresini uzatırdı",
     ),
     "Uranus": Karakter(
         unvan="Uranüs",
@@ -98,7 +98,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         fiil="bozar",
         fiil_anlati="bozardı",
         yalnizken="bozacak bir düzen bulamazdı",
-        gerilerken="yüzü ileriye dönüktür ama adımları geriye gider",
+        gerilerken="bir kez kurduğu düzene her dönüşünde başka bir yerden girerdi",
     ),
     "Neptune": Karakter(
         unvan="Neptün",
@@ -106,7 +106,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         fiil="dağılır",
         fiil_anlati="dağılırdı",
         yalnizken="kimse onun orada olduğundan emin olamazdı",
-        gerilerken="her sabah aynı işe başlar, her akşam biraz geriden bırakır",
+        gerilerken="her sabah aynı işe başlar, her akşam biraz geriden bırakırdı",
     ),
     "Pluto": Karakter(
         unvan="Plüton",
@@ -114,7 +114,7 @@ KARAKTERLER: Dict[str, Karakter] = {
         fiil="söker",
         fiil_anlati="sökerdi",
         yalnizken="söktüğü şeyi yeniden kuracak kimsesi yoktu",
-        gerilerken="bitirmeden bırakır ve bir öncekine döner",
+        gerilerken="bitirmeden bırakır ve bir öncekine dönerdi",
     ),
 }
 

@@ -1375,3 +1375,25 @@ Açık gözlemler:
 - Kayseri: "...yolun yarısından geri getirir" geniş zaman, anlatı geçmiş zamanda; izlenecek.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 23 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1971-11-03 04:50 Erzurum
+- 1989-07-21 15:15 Antalya
+- 2001-02-14 20:40 Gaziantep
+- 1958-10-08 09:05 Bursa
+
+Bulgu: Gaziantep'te geri giden Merkür sahnesi anlatı geçmiş zamandayken
+"...yolun yarısından geri getirir" (geniş zaman) diyordu (22 Aralık'ta Kayseri'de
+açık gözlem). Ayrıca Uranüs'ün `gerilerken` ifadesi şablonun kendi
+"yüzü ileriye dönüktü ama adımları geriye gidiyordu" cümlesini aynen tekrar
+ediyordu. Düzeltme: tüm `gerilerken` ifadeleri geçmiş zamana çevrildi, Uranüs'ünki
+yeniden yazıldı (sozluk.py). Test:
+`test_gerileyen_cisim_cumlesi_gecmis_zamanda_ve_tekrarsiz`.
+
+Açık gözlemler:
+- Erzurum: Venüs–Neptün–Jüpiter ~12° yayılımı "aynı dar dilim" diyor; sınırda, izlenecek.
+- Antalya/Bursa gündüz kapanışı: Venüs/Ay gibi Güneş'ten uzak cisimler de "seçilemiyordu" kapsamında; izlenecek.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

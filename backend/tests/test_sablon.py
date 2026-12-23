@@ -982,3 +982,14 @@ def test_gece_birden_cok_gorunmez_cisim_icin_o_kadar_yakindi_ki_demez():
     cumle = olgular[0].cumle if hasattr(olgular[0], "cumle") else str(olgular[0])
     assert "birlikte doğup" in cumle
     assert "hiçbiri görülemiyordu" not in cumle
+
+
+def test_gerileyen_cisim_cumlesi_gecmis_zamanda_ve_tekrarsiz():
+    """Anlatı geçmiş zamanda; 'gerilerken' ifadeleri geniş zamanda kalmamalı."""
+    from app.story.sablon.sozluk import KARAKTERLER
+    for k in KARAKTERLER.values():
+        if not k.gerilerken:
+            continue
+        assert "ileriye dönüktür" not in k.gerilerken
+        son = k.gerilerken.split()[-1]
+        assert son.endswith(("di", "dı", "du", "dü")), (k.unvan, son)

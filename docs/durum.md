@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 22 Aralık 2026 (Çoklu görünmeyen cisim cümlesi gece Güneş ufkun altındayken "doğup batıyorlardı" der)
+Son güncelleme: 23 Aralık 2026 (Geri giden cisim ifadeleri anlatı zamanıyla uyumlu: geçmiş zaman)
 
 ## Çalışan ve doğrulanmış
 
