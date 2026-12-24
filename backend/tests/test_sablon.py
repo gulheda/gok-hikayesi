@@ -993,3 +993,14 @@ def test_gerileyen_cisim_cumlesi_gecmis_zamanda_ve_tekrarsiz():
         assert "ileriye dönüktür" not in k.gerilerken
         son = k.gerilerken.split()[-1]
         assert son.endswith(("di", "dı", "du", "dü")), (k.unvan, son)
+
+
+def test_safak_dogumunda_meclis_sahnesi_o_gece_demez():
+    """Konya 1962-08-02 05:30: Güneş ufkun altında ama saat sabah; meclis
+    sahnesi 'o gece üçü birden' derken kapanış 'o sabah' diyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1962, 8, 2), birth_time=time(5, 30),
+        latitude=37.87, longitude=32.48, place_name="Konya"))
+    metin = uret(harita)[1]
+    assert "o gece" not in metin and "O gece" not in metin
+    assert "o sabah üçü birden" in metin

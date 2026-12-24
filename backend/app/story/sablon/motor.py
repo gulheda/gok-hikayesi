@@ -130,7 +130,12 @@ class Baglam:
     def an(self) -> str:
         """'o gün' / 'o gece': Güneş'in konumuna uyan zaman ifadesi."""
         if self.gunduz is False:
-            return "o akşam" if self._vakit() == "akşamı" else "o gece"
+            vakit = self._vakit()
+            if vakit == "akşamı":
+                return "o akşam"
+            if vakit == "sabahı":
+                return "o sabah"
+            return "o gece"
         return "o gün"
 
     def _vakit(self) -> Optional[str]:

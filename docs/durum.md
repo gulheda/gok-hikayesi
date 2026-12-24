@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 23 Aralık 2026 (Geri giden cisim ifadeleri anlatı zamanıyla uyumlu: geçmiş zaman)
+Son güncelleme: 24 Aralık 2026 (Şafak doğumlarında meclis sahnesi "o sabah" der)
 
 ## Çalışan ve doğrulanmış
 

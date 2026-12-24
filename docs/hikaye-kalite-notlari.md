@@ -1397,3 +1397,22 @@ Açık gözlemler:
 - Antalya/Bursa gündüz kapanışı: Venüs/Ay gibi Güneş'ten uzak cisimler de "seçilemiyordu" kapsamında; izlenecek.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 24 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1983-03-27 11:15 Hatay
+- 1999-10-19 23:50 Samsun
+- 1962-08-02 05:30 Konya
+- 2010-12-31 16:45 Çanakkale
+
+Bulgu: Konya'da Güneş ufkun altında ama saat sabah (şafak) iken meclis sahnesi
+"o gece üçü birden" diyordu, kapanış ise "o sabah" (tutarsız). Düzeltme:
+`Baglam.an` sabah vaktinde "o sabah" döndürür. Test:
+`test_safak_dogumunda_meclis_sahnesi_o_gece_demez`.
+
+Açık gözlemler:
+- "Ağırlığını hissettin, taşırdı/gelirdi; ama yüzünü hiç görmedin": geniş zaman fiil bu bağlamda belirsiz (Hatay).
+- Çanakkale: ufkun altındaki Plüton, Güneş'in "yanında" anılıyor (haritada doğru, gökte görünmez); izlenecek.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
