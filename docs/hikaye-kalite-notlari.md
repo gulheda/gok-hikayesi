@@ -1416,3 +1416,27 @@ Açık gözlemler:
 - Çanakkale: ufkun altındaki Plüton, Güneş'in "yanında" anılıyor (haritada doğru, gökte görünmez); izlenecek.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 25 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1975-05-14 07:20 Trabzon
+- 1994-09-30 18:10 Van
+- 2005-12-02 02:15 Edirne
+- 1987-02-08 12:00 Mardin
+
+Bulgu: Kapı sahnesinde iki cisim birbirinden uzakken ("tek bir bakışa
+sığmazdı") ardından her zaman "hangisinin sana yol gösterdiğini...
+ayıramadın" geliyordu; uzak cisimler için çelişkili. Düzeltme: bu kapanış
+yalnız yakın (≤5°) ikili için; uzaklar için "İkisi de seni çağırdı; birine
+yürüdün, ötekini omzunun üzerinden gördün." Test:
+`test_uzak_iki_kapi_cismi_icin_ayiramadin_denmez`.
+
+Denendi, değişiklik gerekmedi: T-kare en sıkıyı seçiyor (aspect listesi zaten
+orb'a göre sıralı; gözlemlenebilir fark yok).
+
+Açık gözlemler:
+- Van: Uranüs (çıplak gözle zor görünür) için "gökyüzüne bakabilseydin, onu tam orada bulurdun"; izlenecek.
+- Trabzon: Güneş–Ay–Merkür 35° yayılım "aynı kuşakta" (dürüstçe derece söyleniyor, sınırda).
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

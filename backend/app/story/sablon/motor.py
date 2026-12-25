@@ -408,6 +408,7 @@ def bolum_kapi(b: Baglam) -> List[str]:
         ikinci_imza, ikinci_nokta = kullanilan[1]
         ikinci_adi = ikinci_imza.label.split(",")[0]
         ayrim = None
+        yakin = ikinci_nokta.ad == kurgu
         if ikinci_nokta.ad == kurgu:
             from ...astro.aspects import angular_separation
             c1 = next((x for x in b.chart.bodies if x.name_tr == cisim_adi), None)
@@ -435,10 +436,18 @@ def bolum_kapi(b: Baglam) -> List[str]:
                 f"{ikinci_adi} bekliyordu; {cisim_adi} ile {ikinci_adi} tek bir "
                 "bakışa sığmazdı."
             )
-        satirlar.append(
-            yer_cumlesi + " Hangisinin sana yol gösterdiğini, hangisinin "
-            "yalnızca baktığını sonradan da ayıramadın."
-        )
+        if yakin and (ayrim is None or ayrim <= 5.0):
+            kapanis = (
+                " Hangisinin sana yol gösterdiğini, hangisinin "
+                "yalnızca baktığını sonradan da ayıramadın."
+            )
+        else:
+            # Birbirinden uzak iki cisim "ayrılamaz"; ayrı yerlerde beklerler.
+            kapanis = (
+                " İkisi de seni çağırdı; birine yürüdün, ötekini omzunun "
+                "üzerinden gördün."
+            )
+        satirlar.append(yer_cumlesi + kapanis)
     else:
         satirlar.append(
             f"{cisim_adi} yol gösterdi ama peşinden gitmedi. Ülkeye tek "

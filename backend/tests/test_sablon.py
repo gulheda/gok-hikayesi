@@ -1004,3 +1004,15 @@ def test_safak_dogumunda_meclis_sahnesi_o_gece_demez():
     metin = uret(harita)[1]
     assert "o gece" not in metin and "O gece" not in metin
     assert "o sabah üçü birden" in metin
+
+
+def test_uzak_iki_kapi_cismi_icin_ayiramadin_denmez():
+    """Mardin 1987-02-08 12:00: Ay ile Satürn 'tek bir bakışa sığmazdı' derken
+    'hangisinin yol gösterdiğini ayıramadın' çelişiyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1987, 2, 8), birth_time=time(12, 0),
+        latitude=37.3212, longitude=40.7245, place_name="Mardin"))
+    metin = uret(harita)[1]
+    assert "Ay ile Satürn tek bir bakışa sığmazdı" in metin
+    assert "ayıramadın" not in metin
+    assert "birine yürüdün, ötekini omzunun üzerinden gördün" in metin

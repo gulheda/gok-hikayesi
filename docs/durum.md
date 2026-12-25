@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 24 Aralık 2026 (Şafak doğumlarında meclis sahnesi "o sabah" der)
+Son güncelleme: 25 Aralık 2026 (Kapı sahnesi: uzak iki cisim için "ayıramadın" çelişkisi giderildi)
 
 ## Çalışan ve doğrulanmış
 
@@ -127,3 +127,4 @@ uydurup kaynak başına sınırı tamamen atlayabilir.
 - 20 Aralık: gündüz kulede Venüs için 'bulurdun' çelişkisi giderildi (test eklendi).
 
 Son: 21 Aralık — Kapı sahnesinde aynı noktaya yakın ama 5°'den uzak ikinci cisim "birkaç adım ötede" diye anlatılmıyor (Edirne 18:55).
+- 25 Aralık 2026: kapı sahnesinde 5°'den uzak iki cisim için 'hangisinin yol gösterdiğini ayıramadın' yerine ayrı kapanış (Mardin); test eklendi.
