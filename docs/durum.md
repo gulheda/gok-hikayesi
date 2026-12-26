@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 25 Aralık 2026 (Kapı sahnesi: uzak iki cisim için "ayıramadın" çelişkisi giderildi)
+Son güncelleme: 26 Aralık 2026 (Kule sahnesi: tam çizgideki Tepe/Dip cismi için bozuk "en tepesinden çizgisinde" ifadesi düzeltildi)
 
 ## Çalışan ve doğrulanmış
 
@@ -58,6 +58,7 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
 Son: 19 Aralık — Gündüz ufuktaki gezegen için kapanış "gün ışığında seçemezdin" diyor, "tam orada bulurdun" demiyor (Bolu 10:10).
+Son: 26 Aralık — Tepe/Dip noktasında tam çizgideki cisim "tam gökyüzünün en tepesinde" diye anlatılıyor (Sivas 09:45).
 Önceki: 12 Aralık — Kars: Güneş batmış meclisinde Güneş’ten uzak Mars/Plüton için “seçilemezlerdi” denmiyor.
 Önceki: 8 Aralık — Kapı/arka kapıda ufuktan ≥3° uzak (örn. 7,9°) cisim için "ufka yakın bir noktada duruyordu" (Trabzon 05:20).
 Önceki: 5 Aralık — Işığa karışan cisim için uzaklık sonrası "tam oradaydı" denmiyor (Muğla 18:25).

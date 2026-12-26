@@ -1440,3 +1440,24 @@ Açık gözlemler:
 - Trabzon: Güneş–Ay–Merkür 35° yayılım "aynı kuşakta" (dürüstçe derece söyleniyor, sınırda).
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 26 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1991-06-21 04:40 Rize
+- 1968-11-09 21:30 Kars
+- 2001-04-17 15:05 Muğla
+- 1979-01-25 09:45 Sivas
+
+Bulgu: Sivas'ta Tepe noktasındaki cisim tam çizgideyken kule sahnesi "tam
+gökyüzünün en tepesinden çizgisinde" yazıyordu (ufuk için yazılmış ek,
+Tepe/Dip referansında bozuk Türkçe). Düzeltme: `_ufuk_uzaklik_ifadesi`
+Tepe/Dip için "tam gökyüzünün en tepesinde / en dibinde" üretir. Test:
+`test_tam_cizgide_ifadesi_tepe_ve_dip_icin_bozuk_ek_uretmez`.
+
+Açık gözlemler:
+- Rize 04:40 (Güneş ufkun 3° altında, 10 dk sonra doğacak): meclis sahnesi "o gece üçü birden", kapanış "Rize üstünde gece vardı"; şafak sınırı için "o sabah" eşiği gözden geçirilmeli.
+- Sivas: "Mars ile Merkür ... hiçbiri seçilemiyordu" ama Merkür "en yakını" listesinde yok; izlenecek.
+- Muğla: "Venüs, Plüton ve Chiron gerileme hareketinde" - 0,33 AU en yakın Venüs, tutarlı.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

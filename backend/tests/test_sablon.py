@@ -1016,3 +1016,13 @@ def test_uzak_iki_kapi_cismi_icin_ayiramadin_denmez():
     assert "Ay ile Satürn tek bir bakışa sığmazdı" in metin
     assert "ayıramadın" not in metin
     assert "birine yürüdün, ötekini omzunun üzerinden gördün" in metin
+
+
+def test_tam_cizgide_ifadesi_tepe_ve_dip_icin_bozuk_ek_uretmez():
+    from app.story.sablon.motor import _ufuk_uzaklik_ifadesi as f
+    assert f("gökyüzünün en tepesinden", "0,0 derece") == \
+        ", tam gökyüzünün en tepesinde"
+    assert f("gökyüzünün en dibinden", "0,0 derece") == \
+        ", tam gökyüzünün en dibinde"
+    assert f("batı ufkundan", "0,0 derece") == ", tam batı ufkunun çizgisinde"
+    assert f("batı ufkundan", "1,2 derece") == ", batı ufkundan yalnızca 1,2 derece ötede"

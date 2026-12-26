@@ -350,8 +350,11 @@ def _ufuk_uzaklik_ifadesi(referans: str, derece: str) -> str:
     """', batı ufkundan yalnızca 1,2 derece ötede'; tam çizgideyse
     ', tam batı ufkunun çizgisinde' ('0,0 derece ötede' denmez)."""
     if derece.split()[0] == "0,0":
-        iyelik = referans.replace("ufkundan", "ufkunun")
-        return f", tam {iyelik} çizgisinde"
+        if "ufkundan" in referans:
+            iyelik = referans.replace("ufkundan", "ufkunun")
+            return f", tam {iyelik} çizgisinde"
+        # "gökyüzünün en tepesinden" -> "tam gökyüzünün en tepesinde"
+        return ", tam " + referans[:-len("nden")] + "nde"
     return f", {referans} yalnızca {derece} ötede"
 
 
