@@ -1461,3 +1461,24 @@ Açık gözlemler:
 - Muğla: "Venüs, Plüton ve Chiron gerileme hareketinde" - 0,33 AU en yakın Venüs, tutarlı.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 27 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1983-03-14 06:20 Erzurum
+- 1996-08-02 23:50 Antalya
+- 1975-10-30 13:35 Samsun
+- 2008-05-21 17:55 Gaziantep
+
+Bulgu: Ay dolunayı yeni geçmişken (faz 190-225°, Gaziantep faz ~197°) ek cümle
+"her gece biraz daha inceliyordu" diyordu; incelme hilal imgesi, yarı dolu
+Ay için yanlış. Düzeltme: bu aralık için "dolunaydan yeni uzaklaşmıştı; her
+gece biraz daha küçülüyordu". Test:
+`test_dolunaydan_yeni_gecen_ay_inceliyordu_denmez`.
+
+Açık gözlemler:
+- Erzurum: Güneş ile Ay ufka 7° arayla yakınken "epey yol vardı" (sınırda, kalıyor).
+- Samsun: tam batı çizgisindeki Satürn için "Batmıştı, ufkun altındaydı" biraz kesin.
+- Antalya: 190-265° aralığının üst kısmı (225-265°) hâlâ "inceliyordu"; kabul edilebilir.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

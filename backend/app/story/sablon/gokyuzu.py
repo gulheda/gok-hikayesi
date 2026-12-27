@@ -142,6 +142,8 @@ def ay_evresi(chart: NatalChart) -> Optional[GokOlgusu]:
         ad, ek = "büyüyen ay", "dolunaya yaklaşıyordu"
     elif faz < 190:
         ad, ek = "dolunay", "tamamı aydınlıktı"
+    elif faz < 225:
+        ad, ek = "küçülen ay", "dolunaydan yeni uzaklaşmıştı; her gece biraz daha küçülüyordu"
     elif faz < 265:
         ad, ek = "küçülen ay", "her gece biraz daha inceliyordu"
     elif faz < 280:

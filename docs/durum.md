@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 26 Aralık 2026 (Kule sahnesi: tam çizgideki Tepe/Dip cismi için bozuk "en tepesinden çizgisinde" ifadesi düzeltildi)
+Son güncelleme: 27 Aralık 2026 (Ay evresi: dolunaydan yeni geçen Ay için "inceliyordu" yerine "küçülüyordu")
 
 ## Çalışan ve doğrulanmış
 

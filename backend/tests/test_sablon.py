@@ -1026,3 +1026,14 @@ def test_tam_cizgide_ifadesi_tepe_ve_dip_icin_bozuk_ek_uretmez():
         ", tam gökyüzünün en dibinde"
     assert f("batı ufkundan", "0,0 derece") == ", tam batı ufkunun çizgisinde"
     assert f("batı ufkundan", "1,2 derece") == ", batı ufkundan yalnızca 1,2 derece ötede"
+
+
+def test_dolunaydan_yeni_gecen_ay_inceliyordu_denmez():
+    """Gaziantep 2008-05-21: Ay dolunayı yeni geçmişti (faz ~197°); 'her gece
+    biraz daha inceliyordu' (hilal imgesi) yanlıştı."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(2008, 5, 21), birth_time=time(17, 55),
+        latitude=37.0662, longitude=37.3833, place_name="Gaziantep"))
+    _, govde = uret(harita)
+    assert "dolunaydan yeni uzaklaşmıştı" in govde
+    assert "inceliyordu" not in govde
