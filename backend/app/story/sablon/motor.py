@@ -501,9 +501,16 @@ def bolum_meclis(b: Baglam) -> List[str]:
     )
     if yayilim <= 12:
         dilim = "göğün aynı dar diliminde duruyordu."
-    else:
+    elif yayilim <= 25:
         dilim = (
             "göğün aynı kuşağında duruyordu; en uzak ikisinin arası "
+            f"yaklaşık {round(yayilim)} dereceydi."
+        )
+    else:
+        # 25°'yi aşan yayılım için "aynı kuşakta" abartı olur (Eskişehir
+        # 2015-09-12 16:30: Güneş–Merkür 33°); geniş yayılım dürüstçe söylenir.
+        dilim = (
+            "göğün geniş bir kuşağına yayılmışlardı; en uzak ikisinin arası "
             f"yaklaşık {round(yayilim)} dereceydi."
         )
     if "Güneş" in adlar and b.gunduz is False:

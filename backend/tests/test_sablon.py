@@ -554,6 +554,17 @@ def test_genis_yayilimli_meclis_dar_dilim_denmez():
     assert "en uzak ikisinin arası" in metin
 
 
+def test_25_dereceyi_asan_meclis_ayni_kusakta_denmez():
+    """Eskişehir 2015-09-12 16:30: Güneş–Merkür 33° ayrı; 'aynı kuşağında' abartı."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(2015, 9, 12), birth_time=time(16, 30),
+        latitude=39.7767, longitude=30.5206, place_name="Eskişehir"))
+    metin = uret(harita)[1]
+    assert "ağırlık merkezine" in metin
+    assert "aynı kuşağında" not in metin
+    assert "geniş bir kuşağına yayılmışlardı" in metin
+
+
 def test_zincir_girisi_yeni_sahnede_anilmayan_cismi_yine_demez():
     """Erzurum 1995-10-03 21:10: 'Merkür yine oradaydı' sonrası sahnede Merkür yok."""
     harita = calculate_chart(BirthInput(

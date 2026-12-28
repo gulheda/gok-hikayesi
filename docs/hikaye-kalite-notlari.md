@@ -1482,3 +1482,25 @@ Açık gözlemler:
 - Antalya: 190-265° aralığının üst kısmı (225-265°) hâlâ "inceliyordu"; kabul edilebilir.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 28 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1989-07-07 03:10 Kayseri
+- 2003-11-23 20:40 Denizli
+- 1972-02-29 11:15 Diyarbakır
+- 2015-09-12 16:30 Eskişehir
+
+Bulgu: Eskişehir'de Güneş–Ay–Merkür meclisi 33° yayılmışken "göğün aynı
+kuşağında duruyordu" deniyordu; 25°'yi aşan yayılım için abartı ve "Gökyüzünde
+de öyleydiler" ile çelişiyor. Düzeltme: 25°'den geniş yayılımda "göğün geniş
+bir kuşağına yayılmışlardı; en uzak ikisinin arası yaklaşık N dereceydi".
+Test: `test_25_dereceyi_asan_meclis_ayni_kusakta_denmez`.
+
+Kontrol edildi, hata yok: Kayseri Ay yaşı (faz 45,7°, ~4 gün, Başak 0°) tutarlı.
+
+Açık gözlemler:
+- Denizli: Güneş ufkun altında, yeni ay + tutulma anlatısı "gökyüzünün öteki yüzünde" biraz şiirsel ama tutarlı.
+- Diyarbakır: kapanış genel ("kimi ufkun altındaydı, kimini gün ışığı örtmüştü"), sınırda.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

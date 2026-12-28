@@ -1,6 +1,6 @@
 # Durum
 
-Son güncelleme: 27 Aralık 2026 (Ay evresi: dolunaydan yeni geçen Ay için "inceliyordu" yerine "küçülüyordu")
+Son güncelleme: 28 Aralık 2026 (meclis sahnesi: 25°'den geniş yayılımda "aynı kuşakta" yerine "geniş bir kuşağa yayılmışlardı")
 
 ## Çalışan ve doğrulanmış
 
@@ -57,7 +57,8 @@ motoru — ücretsiz, deterministik, günlük rutinle sürekli iyileşiyor.
 **Seslendirme.** TTS anahtarı yok. Parçalama ve maliyet hesabı test edildi;
 gerçek ses üretilmedi. Hediye ürünü kararıyla öncelik düşük.
 
-Son: 19 Aralık — Gündüz ufuktaki gezegen için kapanış "gün ışığında seçemezdin" diyor, "tam orada bulurdun" demiyor (Bolu 10:10).
+Son: 28 Aralık — Meclis sahnesinde 25°'yi aşan yayılım "aynı kuşağında" diye anlatılmıyor (Eskişehir 16:30).
+Önceki: 19 Aralık — Gündüz ufuktaki gezegen için kapanış "gün ışığında seçemezdin" diyor, "tam orada bulurdun" demiyor (Bolu 10:10).
 Son: 26 Aralık — Tepe/Dip noktasında tam çizgideki cisim "tam gökyüzünün en tepesinde" diye anlatılıyor (Sivas 09:45).
 Önceki: 12 Aralık — Kars: Güneş batmış meclisinde Güneş’ten uzak Mars/Plüton için “seçilemezlerdi” denmiyor.
 Önceki: 8 Aralık — Kapı/arka kapıda ufuktan ≥3° uzak (örn. 7,9°) cisim için "ufka yakın bir noktada duruyordu" (Trabzon 05:20).
