@@ -148,6 +148,13 @@ class Baglam:
         if self.gunduz is False and vakit in (
                 "öğlesi", "öğleden sonrası", "ikindisi"):
             return "akşamı"
+        # Yaz şafağı: saat 03-04 "gece" sayılır ama Güneş doğu ufkunun hemen
+        # altındaysa (1. ev) gün ağarıyordur; "o gece" yerine sabah denmeli.
+        gunes = self.chart.body("Sun")
+        if (self.gunduz is False and vakit == "gecesi"
+                and self.chart.birth.birth_time.hour in (3, 4)
+                and gunes is not None and gunes.house == 1):
+            return "sabahı"
         return vakit
 
     @property
@@ -195,11 +202,7 @@ def bolum_gokyuzu(b: Baglam) -> List[str]:
     i = ch.instant
 
     if ch.birth.time_known:
-        vakit = gunun_vakti(ch.birth.birth_time.hour)
-        # Kış akşamlarında saat "ikindi" aralığında olsa da Güneş batmış
-        # olabilir; anlatı sonradan "o gece" dediği için açılış da uyumlu olmalı.
-        if b.gunduz is False and vakit in ("öğlesi", "öğleden sonrası", "ikindisi"):
-            vakit = "akşamı"
+        vakit = b._vakit()
         yaz = " O yıl yaz saati uygulanıyordu." if i.is_dst else ""
         acilis = (
             f"{tarih_yazi(ch.birth.birth_date)} {vakit}, {b.yer_kisa} "

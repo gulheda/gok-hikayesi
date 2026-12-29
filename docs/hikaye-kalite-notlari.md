@@ -1504,3 +1504,27 @@ Açık gözlemler:
 - Diyarbakır: kapanış genel ("kimi ufkun altındaydı, kimini gün ışığı örtmüştü"), sınırda.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 29 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1992-12-05 05:50 Van
+- 1985-06-18 19:25 Trabzon
+- 2005-02-08 12:45 Adana
+- 1970-09-27 00:30 Konya
+- 1991-06-21 04:40 Rize (açık gözlemden yeniden, düzeltme için)
+
+Bulgu: Rize'de yaz şafağında (04:40, Güneş 1. evde, 10 dk sonra doğacak)
+açılış "gecesi", meclis "o gece", kapanış "gece vardı" diyordu; `gunun_vakti`
+03-04 saatlerini hep "gecesi" sayıyor. Düzeltme: `Baglam._vakit` saat 3-4 ve
+Güneş 1. evdeyse "sabahı" döner; açılış artık `_vakit`'i kullanıyor, böylece
+açılış/meclis/kapanış tutarlı ("şafak sökmemişti"). Test:
+`test_yaz_safagi_03_04_arasi_gece_denmez`.
+
+Kontrol edildi, hata yok: Van/Konya/Adana/Trabzon'da Ay evresi, en yakın gezegen
+uzaklığı (Venüs 0,48 AU), meclis yayılımı tutarlı.
+
+Açık gözlemler:
+- Van: T-kare orbları geniş (4,9°/5,8°) ama metin bunu belirtmiyor; kabul edilebilir.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

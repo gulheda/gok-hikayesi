@@ -1048,3 +1048,19 @@ def test_dolunaydan_yeni_gecen_ay_inceliyordu_denmez():
     _, govde = uret(harita)
     assert "dolunaydan yeni uzaklaşmıştı" in govde
     assert "inceliyordu" not in govde
+
+
+def test_yaz_safagi_03_04_arasi_gece_denmez():
+    """Rize, 21.06.1991 04:40: Güneş 10 dk sonra doğacak (1. ev).
+
+    Açılış 'gecesi', meclis 'o gece', kapanış 'gece vardı' diyordu.
+    """
+    safak = calculate_chart(BirthInput(
+        birth_date=date(1991, 6, 21), birth_time=time(4, 40),
+        latitude=41.0201, longitude=40.5234, place_name="Rize"))
+    assert safak.body("Sun").house == 1
+    _, govde = uret(safak)
+    assert "gecesi, Rize" not in govde
+    assert "o gece" not in govde.lower()
+    assert "gece vardı" not in govde
+    assert "sabahı, Rize" in govde
