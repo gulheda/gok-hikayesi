@@ -1064,3 +1064,21 @@ def test_yaz_safagi_03_04_arasi_gece_denmez():
     assert "o gece" not in govde.lower()
     assert "gece vardı" not in govde
     assert "sabahı, Rize" in govde
+
+
+@pytest.mark.parametrize("eksik,beklenen", [
+    ("Hava", "Havası Olmayan Ülke"),
+    ("Toprak", "Toprağı Olmayan Ülke"),
+    ("Ateş", "Ateşi Olmayan Ülke"),
+    ("Su", "Suyu Olmayan Ülke"),
+])
+def test_eksik_element_basligi_iyelikli_kalip_kullanir(eksik, beklenen):
+    """'Havayı olmayan ülke' bozuk Türkçeydi; doğrusu 'Havası olmayan ülke'."""
+    from types import SimpleNamespace
+    from app.story.sablon.motor import _baslik
+
+    b = SimpleNamespace(
+        chart=SimpleNamespace(
+            balance=SimpleNamespace(missing_elements=[eksik])),
+        imzalar={}, gunduz=True)
+    assert _baslik(b) == beklenen

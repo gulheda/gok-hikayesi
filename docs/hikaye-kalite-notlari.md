@@ -1528,3 +1528,21 @@ Açık gözlemler:
 - Van: T-kare orbları geniş (4,9°/5,8°) ama metin bunu belirtmiyor; kabul edilebilir.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 30 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1978-04-11 07:15 Malatya
+- 1999-01-17 22:05 Edirne
+- 1966-08-25 15:40 Sinop
+- 2011-11-02 02:25 Hakkari
+
+Bulgu: Sinop'ta havası eksik haritanın başlığı "Havayı Olmayan Ülke" çıkıyordu
+(belirtme hâli bu kalıpta bozuk). Düzeltme: `_baslik` iyelikli kalıp kullanır:
+"Havası / Toprağı / Ateşi / Suyu Olmayan Ülke" (Su düzensiz). Test:
+`test_eksik_element_basligi_iyelikli_kalip_kullanir`.
+
+Açık gözlemler:
+- Malatya: kapanış "hiçbiri seçilemiyordu" ama Venüs ufkun 7° üstünde; gün ışığı (şafak sonrası) nedeniyle sınırda.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

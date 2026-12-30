@@ -949,8 +949,10 @@ def _baslik(b: Baglam) -> str:
     denge = b.chart.balance
     if denge.missing_elements:
         eksik = denge.missing_elements[0]
-        # "Toprak" + belirtme -> "Toprağı"; düz birleştirme "Topraki" verirdi.
-        return f"{belirtme(eksik)} Olmayan Ülke"
+        # Eksik öğe iyelikli kalıpta kullanılır: "Havası olmayan ülke"
+        # (belirtme hâli "Havayı" bozuk olurdu); "Su" düzensizdir: "Suyu".
+        iyelikli = {"Su": "Suyu"}.get(eksik) or iyelik3(eksik)
+        return f"{iyelikli} Olmayan Ülke"
     if b.imzalar.get("angular"):
         return "Kapıda Duranlar"
     if b.imzalar.get("stellium_house") or b.imzalar.get("stellium_sign"):
