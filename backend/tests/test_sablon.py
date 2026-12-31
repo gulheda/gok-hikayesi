@@ -983,6 +983,17 @@ def test_ayni_noktada_ama_uzak_ikinci_cisim_icin_birkac_adim_otede_demez():
     assert "arasında epey yol vardı" in metin
 
 
+def test_bes_sekiz_derece_uzak_ikinci_cisim_icin_tek_bakisa_sigmazdi_demez():
+    """Afyonkarahisar 1996-05-09 17:45: Neptün–Uranüs 6,9° arayla; 'tek bir bakışa sığmazdı' abartıydı."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1996, 5, 9), birth_time=time(17, 45),
+        latitude=38.7507, longitude=30.5567, place_name="Afyonkarahisar"))
+    metin = uret(harita)[1]
+    assert "aynı kapının yakınındaydı" in metin
+    assert "tek bir bakışa sığmazdı" not in metin
+    assert "güçlükle sığardı" in metin
+
+
 def test_gece_birden_cok_gorunmez_cisim_icin_o_kadar_yakindi_ki_demez():
     """Güneş ufkun altındayken asıl neden gece değil, Güneş'le doğup batmaları."""
     harita = calculate_chart(BirthInput(

@@ -1546,3 +1546,23 @@ Açık gözlemler:
 - Malatya: kapanış "hiçbiri seçilemiyordu" ama Venüs ufkun 7° üstünde; gün ışığı (şafak sonrası) nedeniyle sınırda.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 31 Aralık 2026
+
+Denenen haritalar (tarih saat il):
+- 1983-03-14 09:20 Ordu
+- 2001-08-30 23:50 Mardin
+- 1975-12-02 13:05 Bolu
+- 1996-05-09 17:45 Afyonkarahisar
+
+Bulgu: Afyonkarahisar'da bodrum sahnesinde Neptün ile Uranüs aynı açısal
+noktaya yakın ama 6,9° arayla; "tek bir bakışa sığmazdı" abartıydı. Düzeltme:
+5–8° arası için "aynı bakışa ancak güçlükle sığardı", 8°'den fazlası aynen
+eski cümle. Test: `test_bes_sekiz_derece_uzak_ikinci_cisim_icin_tek_bakisa_sigmazdi_demez`.
+
+Kontrol edildi, hata yok: Mardin T-kare (Güneş–Satürn kare orb 6,8°, CLI yalnızca ilk 8 açıyı listeler), Bolu Mars 0,57 AU (Aralık 1975 karşıtlığı), Ordu element sayımı.
+
+Açık gözlemler:
+- Afyonkarahisar: "o dönem boyunca hiç kimse onu göremezdi" (Merkür Güneş'e yakın) biraz garip.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).
