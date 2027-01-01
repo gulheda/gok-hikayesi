@@ -688,6 +688,24 @@ def bolum_bag(b: Baglam) -> List[str]:
             "kolaydı — zor olan, nereye gittiğini bilmemekti."
         )
     giris = "Ülkeden geçen dümdüz bir yol vardı ve o yolu yürüdün"
+    if en_dar.type_key == "conjunction":
+        # Kavuşumda iki cisim aynı noktadadır; "yolun iki ucu" diye ayrı
+        # uçlar anlatmak "yan yana oturuyordu" cümlesiyle çelişir.
+        if geri_a and geri_b:
+            sonuc = (
+                "İkisi birlikte geriye doğru kayıyordu, yine de yürümek "
+                "kolaydı — zor olan, nereye gittiğini bilmemekti."
+            )
+        elif geri_a or geri_b:
+            sonuc = (
+                "İkisinden biri geriye doğru kayıyordu, yine de yürümek "
+                "kolaydı — zor olan, nereye gittiğini bilmemekti."
+            )
+        else:
+            sonuc = (
+                "İkisi de yerinden kımıldamadığı için yürümek "
+                "kolaydı — zor olan, nereye gittiğini bilmemekti."
+            )
     if en_dar.type_key == "square":
         # 90° dik açıdır, düz hat değil: "dümdüz yol" ve "yürümek kolaydı"
         # gerilimli bir açıyla çelişir.

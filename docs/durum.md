@@ -130,3 +130,4 @@ uydurup kaynak başına sınırı tamamen atlayabilir.
 
 Son: 21 Aralık — Kapı sahnesinde aynı noktaya yakın ama 5°'den uzak ikinci cisim "birkaç adım ötede" diye anlatılmıyor (Edirne 18:55).
 - 25 Aralık 2026: kapı sahnesinde 5°'den uzak iki cisim için 'hangisinin yol gösterdiğini ayıramadın' yerine ayrı kapanış (Mardin); test eklendi.
+- 1 Ocak 2027: yol sahnesinde kavuşum için 'yolun iki ucu' çelişkisi giderildi, 'İkisi de yerinden kımıldamadığı için…' deniyor (Kastamonu 06:05); test eklendi.

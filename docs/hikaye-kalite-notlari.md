@@ -1566,3 +1566,26 @@ Açık gözlemler:
 - Afyonkarahisar: "o dönem boyunca hiç kimse onu göremezdi" (Merkür Güneş'e yakın) biraz garip.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 1 Ocak 2027
+
+Denenen haritalar (tarih saat il):
+- 1988-07-14 16:10 Erzurum
+- 2003-10-21 21:35 Antalya
+- 1979-02-26 06:05 Kastamonu
+- 1995-09-03 11:50 Gaziantep
+
+Bulgu: Kastamonu'da Ay–Mars kavuşumu "yan yana oturuyordu" diye anlatılıp
+hemen ardından "Yolun iki ucu da yerinden kımıldamadığı için yürümek kolaydı"
+diyordu; kavuşumda iki cisim aynı noktadadır, "iki uç" çelişir. Düzeltme:
+kavuşumda sonuç cümlesi "İkisi de yerinden kımıldamadığı için…" (geri giden
+için "İkisi birlikte / İkisinden biri geriye doğru kayıyordu"). Test:
+`test_kavusumda_yolun_iki_ucu_denmez`.
+
+Kontrol edildi, hata yok: Antalya Ay evresi (küçülen hilal) ve yaz saati
+(2003-10-21 hâlâ yaz saati), Erzurum Güneş–Ay 7° yeni ay, Gaziantep ilk dördün.
+
+Açık gözlemler:
+- Gaziantep kare sahnesi: "Yolların uçları birbirine dönmüyordu" belirsiz.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

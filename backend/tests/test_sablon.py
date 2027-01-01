@@ -494,7 +494,7 @@ def test_yol_sahnesi_iki_uc_da_gerileyense_biri_denmez():
     _, govde = uret(harita)
     yol = govde.split("dümdüz bir yol vardı", 1)[1].split("\n\n")[0]
     assert "uçlarından biri" not in yol
-    assert "Yolun iki ucu da geriye doğru kayıyordu" in yol
+    assert "İkisi birlikte geriye doğru kayıyordu" in yol
 
 
 def test_ufuktaki_cisim_yukselme_suresi_dereceyle_uyumlu():
@@ -1093,3 +1093,18 @@ def test_eksik_element_basligi_iyelikli_kalip_kullanir(eksik, beklenen):
             balance=SimpleNamespace(missing_elements=[eksik])),
         imzalar={}, gunduz=True)
     assert _baslik(b) == beklenen
+
+
+def test_kavusumda_yolun_iki_ucu_denmez():
+    """Kavuşumda iki cisim aynı noktadadır; 'yolun iki ucu' çelişirdi.
+
+    Kastamonu 1979-02-26 06:05: Ay–Mars kavuşumu 'yan yana oturuyordu' deyip
+    sonra 'yolun iki ucu da yerinden kımıldamadığı için' diyordu.
+    """
+    h = calculate_chart(BirthInput(
+        birth_date=date(1979, 2, 26), birth_time=time(6, 5),
+        latitude=41.3887, longitude=33.7827, place_name="Kastamonu"))
+    _, govde = uret(h)
+    assert "yan yana oturuyordu" in govde
+    assert "Yolun iki ucu" not in govde
+    assert "İkisi de yerinden kımıldamadığı için" in govde
