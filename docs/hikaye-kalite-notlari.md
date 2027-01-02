@@ -1589,3 +1589,25 @@ Açık gözlemler:
 - Gaziantep kare sahnesi: "Yolların uçları birbirine dönmüyordu" belirsiz.
 - "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
 - LLM kıyası yapılmadı (GEMINI_API_KEY yok).
+
+## 2 Ocak 2027
+
+Denenen haritalar (tarih saat il):
+- 1972-06-19 04:40 Rize
+- 2008-12-05 18:25 Konya
+- 1990-03-27 12:30 Van
+- 1985-10-08 00:45 Tekirdağ
+
+Bulgu: Rize'de Güneş 12. evde (ufkun üstünde) olduğu hâlde açılış "19 Haziran
+1972 gecesi" diyor, kapanış "gündüzdü" diyordu. Düzeltme: `_vakit`, Güneş
+ufkun üstündeyken saat "gece" aralığına düşerse "sabahı" (12'den önce) ya da
+"akşamı" der. Test: `test_yaz_tanyerinde_gunes_ufkun_ustundeyse_acilis_gecesi_demez`.
+
+Kontrol edildi, hata yok: Konya Güneş–Mars kavuşumu ve gömülü Merkür; Van yeni ay + Ay–Merkür kavuşumu; Tekirdağ son dördün.
+
+Açık gözlemler:
+- Van kule sahnesi: Ay "ışığa karışmıştı" ama Ay–Güneş 8° değil, yeni ay: tutarlı.
+- Konya: "gündüz de gece de hiçbiri görülemezdi" sahnesi biraz ağır.
+- Tekirdağ: "Merkür ile Jüpiter tek bakışa sığmazdı" — bu kez gerçekten uzak, doğru.
+- "Kapıyı çalmadan girdin" kalıbı yine her mecliste.
+- LLM kıyası yapılmadı (GEMINI_API_KEY yok).

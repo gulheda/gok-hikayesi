@@ -155,6 +155,11 @@ class Baglam:
                 and self.chart.birth.birth_time.hour in (3, 4)
                 and gunes is not None and gunes.house == 1):
             return "sabahı"
+        # Yaz şafağı/alacası: saat "gece" aralığında ama Güneş ufkun üstünde
+        # (7-12. ev); açılış "gecesi" derken kapanış "gündüzdü" diyordu.
+        if self.gunduz is True and vakit == "gecesi":
+            return ("sabahı" if self.chart.birth.birth_time.hour < 12
+                    else "akşamı")
         return vakit
 
     @property

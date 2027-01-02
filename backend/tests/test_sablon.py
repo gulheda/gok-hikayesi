@@ -1108,3 +1108,14 @@ def test_kavusumda_yolun_iki_ucu_denmez():
     assert "yan yana oturuyordu" in govde
     assert "Yolun iki ucu" not in govde
     assert "İkisi de yerinden kımıldamadığı için" in govde
+
+
+def test_yaz_tanyerinde_gunes_ufkun_ustundeyse_acilis_gecesi_demez():
+    """Rize 1972-06-19 04:40: Güneş 12. evde (ufkun üstünde); açılış 'gecesi'
+    derken kapanış 'gündüzdü' diyordu."""
+    harita = calculate_chart(BirthInput(
+        birth_date=date(1972, 6, 19), birth_time=time(4, 40),
+        latitude=41.02, longitude=40.52, place_name="Rize"))
+    metin = uret(harita)[1]
+    assert "Haziran 1972 gecesi" not in metin
+    assert "Haziran 1972 sabahı" in metin
